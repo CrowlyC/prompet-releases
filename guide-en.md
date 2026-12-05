@@ -18,7 +18,8 @@ Open the [windows folder](windows/), click the `Prompet-win-….zip` with the hi
 5. When the character appears at the bottom right, you're done!
 
 > ⚠ **PCs with "Smart App Control" turned on will block it.** (Settings › Privacy & security › Windows Security › App & browser control)
-> It's hard to turn back on once off, so in that case please wait for the signed release instead.
+> Turning it off lets you run it. Recent Windows builds let you turn it back on in the same place, but **on some versions, turning it back on requires reinstalling Windows** — check before you turn it off.
+> Turning it back on blocks this unsigned beta again; the signed release will work with it on.
 
 ## 4. Try it
 | To… | Do this |
