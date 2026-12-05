@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta5",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta5.zip",
-                    "sha256":  "0dca333a449df45d03c5dbc1d5b83f9b60c94016b4e290b0113203a1b39536b5",
-                    "size":  81110185,
+                    "version":  "0.5.0-beta6",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta6.zip",
+                    "sha256":  "82dc061ba66697bb073c9dff235ebd75e318787f963dc55e45ac9b803348ee49",
+                    "size":  81110981,
                     "date":  "2026-12-06",
                     "notes":  {
-                                  "ko":  "메뉴에 💌 의견 보내기가 생겼어요. 오류가 생기면 기록을 남기고, ⚙ 설정 › 고급 › 문제 정보 복사로 설문지에 붙여 넣을 수 있어요. 영어 안내문 추가.",
-                                  "ja":  "メニューに 💌 ご意見を送る を追加しました。エラーを記録し、⚙ 設定 › 詳細 › 問題の情報をコピー でフォームに貼り付けられます。英語の案内を追加。",
-                                  "en":  "Adds 💌 Send feedback to the menu. Errors are now logged; copy them via ⚙ Settings › Advanced › Copy diagnostic info. English guide added."
+                                  "ko":  "작업이 끝나거나 허락이 필요하면 펫 옆 카드로 알려 줘요. 윈도우 알림은 기본으로 꺼 두었고(설정에서 켤 수 있어요), 알림 소리가 두 번 나던 문제를 고쳤어요. 스마트 앱 컨트롤 안내도 고쳤어요.",
+                                  "ja":  "作業が終わったときや許可が必要なときは、ペットの横のカードでお知らせします。Windowsの通知は最初はオフにしました(設定でオンにできます)。通知音が2回鳴る問題を直しました。スマート アプリ コントロールの案内も修正しました。",
+                                  "en":  "Done and approval alerts now show in a card next to the pet. Windows notifications are off by default (turn them on in Settings), and the double alert sound is fixed. Updated the Smart App Control note."
                               }
                 },
     "feedback":  {
