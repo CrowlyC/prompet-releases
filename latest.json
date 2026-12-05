@@ -1,0 +1,14 @@
+{
+    "windows":  {
+                    "version":  "0.5.0-beta4",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta4.zip",
+                    "sha256":  "e846db1a6c34c761a522e5c4661ac9cb0c45b005ed20e86ab9565bf267a6035a",
+                    "size":  81108107,
+                    "date":  "2026-12-06",
+                    "notes":  {
+                                  "ko":  "업데이트 기능이 생겼어요(메뉴 ⬆ 업데이트). 이름이 Prompet으로 바뀌었어요. 새 메뉴, 설치 옵션 창, 캐릭터에게 컴퓨터 맡기기(시험).",
+                                  "ja":  "アップデート機能を追加しました(メニュー ⬆ アップデート)。名前が Prompet に変わりました。新しいメニュー、インストール時の選択画面、キャラクターにコンピューターを任せる(試験)。",
+                                  "en":  "Adds in-app updates (menu ⬆ Update). Renamed to Prompet. New menu, install options, let the character use the computer (beta)."
+                              }
+                }
+}
