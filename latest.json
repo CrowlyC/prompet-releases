@@ -10,5 +10,8 @@
                                   "ja":  "メニューに 💌 ご意見を送る を追加しました。エラーを記録し、⚙ 設定 › 詳細 › 問題の情報をコピー でフォームに貼り付けられます。英語の案内を追加。",
                                   "en":  "Adds 💌 Send feedback to the menu. Errors are now logged; copy them via ⚙ Settings › Advanced › Copy diagnostic info. English guide added."
                               }
-                }
+                },
+    "feedback":  {
+                     "url":  "https://docs.google.com/forms/d/e/1FAIpQLSdsTvBJRyk1SFEeSWxjm8h43QxIO0zwNQU80k9HEmgRckpaNg/viewform?usp=pp_url\u0026entry.1134114277=VERSION\u0026entry.154151847=OS"
+                 }
 }
