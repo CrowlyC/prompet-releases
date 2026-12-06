@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta6",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta6.zip",
-                    "sha256":  "82dc061ba66697bb073c9dff235ebd75e318787f963dc55e45ac9b803348ee49",
-                    "size":  81110981,
+                    "version":  "0.5.0-beta7",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta7.zip",
+                    "sha256":  "5fd26799f66ccc2b3a47d7e2f0e65e9a7675eb0b1265811b1f6176869b050cff",
+                    "size":  81114300,
                     "date":  "2026-12-06",
                     "notes":  {
-                                  "ko":  "작업이 끝나거나 허락이 필요하면 펫 옆 카드로 알려 줘요. 윈도우 알림은 기본으로 꺼 두었고(설정에서 켤 수 있어요), 알림 소리가 두 번 나던 문제를 고쳤어요. 스마트 앱 컨트롤 안내도 고쳤어요.",
-                                  "ja":  "作業が終わったときや許可が必要なときは、ペットの横のカードでお知らせします。Windowsの通知は最初はオフにしました(設定でオンにできます)。通知音が2回鳴る問題を直しました。スマート アプリ コントロールの案内も修正しました。",
-                                  "en":  "Done and approval alerts now show in a card next to the pet. Windows notifications are off by default (turn them on in Settings), and the double alert sound is fixed. Updated the Smart App Control note."
+                                  "ko":  "🌙 새 기능 \"함께 집중하는 방\"(시험): 펫 메뉴에서 열면 시덴 레이와 같은 방에서 뽀모도로로 집중할 수 있어요. 빗소리·키보드·밤의 도시 소리를 따로 조절할 수 있어요. 메뉴의 Claude 점이 Claude Code 연결 상태도 함께 보여 줘요.",
+                                  "ja":  "🌙 新機能「一緒に集中する部屋」(試験):ペットのメニューから開くと、紫電レイと同じ部屋でポモドーロで集中できます。雨音・キーボード・夜の街の音をそれぞれ調節できます。メニューのClaudeの点が、Claude Codeの接続状態もあわせて表示します。",
+                                  "en":  "🌙 New \"Focus Room\" (beta): open it from the pet menu to focus with Shiden Rei using the pomodoro timer, with separate rain, keyboard and night-city sounds. The Claude dot in the menu now also shows the Claude Code connection."
                               }
                 },
     "feedback":  {
