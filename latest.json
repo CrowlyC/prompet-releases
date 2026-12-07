@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta10",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta10.zip",
-                    "sha256":  "a7567dbb782d2d1b1608d482b77430e96194d21adbd3e3470a6d1f4ad562c596",
-                    "size":  97624874,
+                    "version":  "0.5.0-beta11",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta11.zip",
+                    "sha256":  "3ebd299563d0557a1cb1814b6ebbed64e951a862eab734d82116c25e98e35579",
+                    "size":  97808936,
                     "date":  "2026-12-07",
                     "notes":  {
-                                  "ko":  "🔒 개발할 때만 쓰는 메뉴(캐릭터 폴더 열기, 미리보기 등)를 시험판에서 숨겼어요. 업데이트 확인·문제 정보 복사·의견 보내기는 그대로예요. 시안 캐릭터는 곧 자동으로 받을 수 있게 준비하고 있어요.",
-                                  "ja":  "🔒 開発のときだけ使うメニュー(キャラクターフォルダを開く、プレビューなど)を試用版では非表示にしました。アップデートの確認・問題情報のコピー・ご意見を送るはそのままです。試作キャラクターは、まもなく自動で受け取れるよう準備中です。",
-                                  "en":  "🔒 Developer-only menu items (Open character folder, Preview, etc.) are now hidden in the test build. Check for updates, Copy problem info, and Send feedback are still there. Draft characters will soon be downloadable automatically."
+                                  "ko":  "🎭 새 캐릭터를 자동으로 받아요 (코하쿠·가렌트·모리네·오토하·시오리 시안). 켠 뒤 잠시 기다리면 메뉴 🎭 캐릭터에 생겨요. 🔒 캐릭터 파일은 잠긴 파일 하나로 들어가 공식 서명이 있는 것만 읽어요.",
+                                  "ja":  "🎭 新しいキャラクターを自動で受け取ります(コハク・ガレント・モリネ・オトハ・シオリの試作案)。起動して少し待つとメニュー🎭 キャラクターに追加されます。🔒 キャラクターファイルはロックされた1つのファイルになり、公式の署名があるものだけを読み込みます。",
+                                  "en":  "🎭 New characters now download automatically (drafts: Kohaku, Garent, Morine, Otoha, Shiori). They appear in the 🎭 Character menu shortly after launch. 🔒 Character files are locked into a single signed file."
                               }
                 },
     "feedback":  {

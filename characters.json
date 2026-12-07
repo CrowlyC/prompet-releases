@@ -1,0 +1,75 @@
+{
+    "format":  1,
+    "characters":  [
+                       {
+                           "id":  "garent",
+                           "version":  "20261207",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-garent-20261207/garent-20261207.prompet-char",
+                           "size":  10853589,
+                           "sha256":  "94b1e57526672573d81b69a097d24a8daf842be8adad7a583779cd1424947f12",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "가렌트",
+                                         "ja":  "ガレント",
+                                         "en":  "Garent"
+                                     }
+                       },
+                       {
+                           "id":  "kohaku",
+                           "version":  "20261207",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-kohaku-20261207/kohaku-20261207.prompet-char",
+                           "size":  8515991,
+                           "sha256":  "1d6b3bcf0a73c95434261eabe94fbd3f4b7c3cbbb1e1f72ce1434c5e6f142259",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "코하쿠",
+                                         "ja":  "コハク",
+                                         "en":  "Kohaku"
+                                     }
+                       },
+                       {
+                           "id":  "morine",
+                           "version":  "20261207",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-morine-20261207/morine-20261207.prompet-char",
+                           "size":  7607074,
+                           "sha256":  "92d882865a98c753a7dd1429d940c7f397a138b4763e7f41e7fdc2d87a2cccee",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "모리네",
+                                         "ja":  "モリネ",
+                                         "en":  "Morine"
+                                     }
+                       },
+                       {
+                           "id":  "otoha",
+                           "version":  "20261207",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-otoha-20261207/otoha-20261207.prompet-char",
+                           "size":  7850564,
+                           "sha256":  "0b8017a35bc1cf8cf6f1d83bd8600088a2d34fbaad6948199dc4c8834a9d938d",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "오토하",
+                                         "ja":  "オトハ",
+                                         "en":  "Otoha"
+                                     }
+                       },
+                       {
+                           "id":  "shiori",
+                           "version":  "20261207",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-shiori-20261207/shiori-20261207.prompet-char",
+                           "size":  7943957,
+                           "sha256":  "ba10b30a01a4ac5bb938fd1d55b9ab438bdc281fcf9b8bcc2bdfa5e8f57217cf",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "시오리",
+                                         "ja":  "シオリ",
+                                         "en":  "Shiori"
+                                     }
+                       }
+                   ]
+}
