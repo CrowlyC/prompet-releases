@@ -7,7 +7,7 @@ Prompet은 화면 구석에 사는 **AI 데스크톱 동반자**예요. Claude·
 - (있으면 좋아요) Claude Code, Claude 앱, ChatGPT 앱, Gemini 앱
 
 ## 2. 받기
-[windows 폴더](windows/)에서 가장 높은 번호의 `Prompet-win-….zip`을 눌러 **Download**(⬇)를 누르세요.
+[Releases 페이지](https://github.com/CrowlyC/prompet-releases/releases)에서 가장 높은 번호의 **Prompet Windows …** 를 찾아, 아래 **Assets**의 `Prompet-win-….zip`을 누르세요.
 
 ## 3. 설치 (2분)
 1. 받은 zip을 **오른쪽 클릭 → 속성 → 아래 "차단 해제" 체크 → 확인** (경고가 덜 떠요)

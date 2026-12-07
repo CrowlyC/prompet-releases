@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta12",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta12.zip",
-                    "sha256":  "0d6eb8c75cc42372865931afaead312f89cf5449d67d79130870ea3197f5d170",
-                    "size":  97808514,
-                    "date":  "2026-12-07",
+                    "version":  "0.5.0-beta13",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta13/Prompet-win-0.5.0-beta13.zip",
+                    "sha256":  "70179bf303d886ec29afb619bfbd679c017c673548fe8d9ae4f99ae233941bfa",
+                    "size":  113988291,
+                    "date":  "2026-12-08",
                     "notes":  {
-                                  "ko":  "⬆ 메뉴에 업데이트 버튼이 늘 있어요. 누르면 새 판을 확인하고, 있으면 바로 업데이트해요. 앱이 최신이면 새 캐릭터도 같이 찾아요. 켤 때마다 새 판을 확인해요. 자동 확인 스위치는 설정 → 고급으로 옮겼어요.",
-                                  "ja":  "⬆ メニューにいつも「アップデート」ボタンがあります。押すと新しいバージョンを確認し、あればすぐにアップデートします。アプリが最新なら新しいキャラクターも一緒に探します。起動するたびに新しいバージョンを確認します。自動確認のスイッチは設定 → 詳細に移しました。",
-                                  "en":  "⬆ An Update button is now always in the menu. It checks for a new version and updates right away; if the app is up to date, it also looks for new characters. The app now checks for updates every time it starts. Auto-check switches moved to Settings → Advanced."
+                                  "ko":  "🦭 아자라시가 새 모습이 됐어요! 동그란 안경을 쓴 하얀 물범이에요. 커피를 마시고, 안경을 닦고, 손을 흔들고, 걸어 다녀요. 그리고 메뉴를 열 때 메모리를 훨씬 덜 써요 (약 900MB → 약 300MB).",
+                                  "ja":  "🦭 アザラシが新しい姿になりました! 丸いメガネの白いアザラシです。コーヒーを飲んだり、メガネを拭いたり、手を振ったり、歩き回ったりします。また、メニューを開いたときのメモリ使用量がぐっと減りました(約900MB → 約300MB)。",
+                                  "en":  "🦭 Azarashi has a brand-new look: a round-glasses white seal that sips coffee, polishes its glasses, waves and walks around. Opening the menu also uses far less memory (about 900MB → 300MB)."
                               }
                 },
     "feedback":  {

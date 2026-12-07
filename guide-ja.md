@@ -7,7 +7,7 @@ Prompet は画面の隅に住む **AIのデスクトップ相棒** です。Clau
 - (あると便利)Claude Code、Claudeアプリ、ChatGPTアプリ、Geminiアプリ
 
 ## 2. ダウンロード
-[windows フォルダ](windows/) で一番大きい番号の `Prompet-win-….zip` を開き、**Download**(⬇)を押してください。
+[Releases ページ](https://github.com/CrowlyC/prompet-releases/releases) で一番大きい番号の **Prompet Windows …** を探し、下の **Assets** にある `Prompet-win-….zip` を押してください。
 
 ## 3. インストール(2分)
 1. ダウンロードした zip を **右クリック → プロパティ → 下の「許可する」にチェック → OK**(警告が出にくくなります)

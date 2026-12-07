@@ -7,7 +7,7 @@ Prompet is an **AI desktop buddy** that lives in the corner of your screen. It w
 - (Nice to have) Claude Code, the Claude app, the ChatGPT app, the Gemini app
 
 ## 2. Download
-Open the [windows folder](windows/), click the `Prompet-win-….zip` with the highest number, then **Download** (⬇).
+On the [Releases page](https://github.com/CrowlyC/prompet-releases/releases), find the **Prompet Windows …** with the highest number and click `Prompet-win-….zip` under **Assets**.
 
 ## 3. Install (2 minutes)
 1. Right-click the zip → **Properties** → tick **"Unblock"** at the bottom → OK (fewer warnings)

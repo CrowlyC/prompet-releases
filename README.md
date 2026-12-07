@@ -12,7 +12,7 @@ Release downloads for **Prompet**, an AI desktop buddy. (No source code here.)
 | 日本語 | [はじめにお読みください](guide-ja.md) |
 | English | [Getting started](guide-en.md) |
 
-다운로드 / ダウンロード / Download: [`windows/`](windows/) 폴더의 가장 높은 번호 zip · 一番大きい番号の zip · the zip with the highest number
+다운로드 / ダウンロード / Download: [Releases](https://github.com/CrowlyC/prompet-releases/releases) — 가장 높은 번호의 **Prompet Windows** · 一番大きい番号の **Prompet Windows** · the highest **Prompet Windows** (Assets → `Prompet-win-….zip`)
 
 ## latest.json
 
