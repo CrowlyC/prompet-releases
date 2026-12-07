@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta11",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta11.zip",
-                    "sha256":  "3ebd299563d0557a1cb1814b6ebbed64e951a862eab734d82116c25e98e35579",
-                    "size":  97808936,
+                    "version":  "0.5.0-beta12",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta12.zip",
+                    "sha256":  "0d6eb8c75cc42372865931afaead312f89cf5449d67d79130870ea3197f5d170",
+                    "size":  97808514,
                     "date":  "2026-12-07",
                     "notes":  {
-                                  "ko":  "🎭 새 캐릭터를 자동으로 받아요 (코하쿠·가렌트·모리네·오토하·시오리 시안). 켠 뒤 잠시 기다리면 메뉴 🎭 캐릭터에 생겨요. 🔒 캐릭터 파일은 잠긴 파일 하나로 들어가 공식 서명이 있는 것만 읽어요.",
-                                  "ja":  "🎭 新しいキャラクターを自動で受け取ります(コハク・ガレント・モリネ・オトハ・シオリの試作案)。起動して少し待つとメニュー🎭 キャラクターに追加されます。🔒 キャラクターファイルはロックされた1つのファイルになり、公式の署名があるものだけを読み込みます。",
-                                  "en":  "🎭 New characters now download automatically (drafts: Kohaku, Garent, Morine, Otoha, Shiori). They appear in the 🎭 Character menu shortly after launch. 🔒 Character files are locked into a single signed file."
+                                  "ko":  "⬆ 메뉴에 업데이트 버튼이 늘 있어요. 누르면 새 판을 확인하고, 있으면 바로 업데이트해요. 앱이 최신이면 새 캐릭터도 같이 찾아요. 켤 때마다 새 판을 확인해요. 자동 확인 스위치는 설정 → 고급으로 옮겼어요.",
+                                  "ja":  "⬆ メニューにいつも「アップデート」ボタンがあります。押すと新しいバージョンを確認し、あればすぐにアップデートします。アプリが最新なら新しいキャラクターも一緒に探します。起動するたびに新しいバージョンを確認します。自動確認のスイッチは設定 → 詳細に移しました。",
+                                  "en":  "⬆ An Update button is now always in the menu. It checks for a new version and updates right away; if the app is up to date, it also looks for new characters. The app now checks for updates every time it starts. Auto-check switches moved to Settings → Advanced."
                               }
                 },
     "feedback":  {
