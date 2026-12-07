@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta8",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta8.zip",
-                    "sha256":  "d7d67bbca718221810bac7679b3d2f0dea010066cb370a4f6d0a1fce1af45b1b",
-                    "size":  81114543,
-                    "date":  "2026-12-06",
+                    "version":  "0.5.0-beta9",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/raw/main/windows/Prompet-win-0.5.0-beta9.zip",
+                    "sha256":  "1778c60f996e413052fcc93e3965ca0587e50878448f5388de6fa4b628ebdc2c",
+                    "size":  97618831,
+                    "date":  "2026-12-07",
                     "notes":  {
-                                  "ko":  "🌙 \"함께 집중하는 방\"(시험): 펫 메뉴에서 열면 시덴 레이와 같은 방에서 뽀모도로로 집중할 수 있어요. 메뉴의 Claude 점이 Claude Code 연결 상태도 보여 줘요. 윈도우가 한국어·일본어·영어가 아니면 영어로 말해요.",
-                                  "ja":  "🌙「一緒に集中する部屋」(試験):ペットのメニューから開くと、紫電レイと同じ部屋でポモドーロで集中できます。メニューのClaudeの点がClaude Codeの接続状態も表示します。Windowsが韓国語・日本語・英語以外のときは英語で話します。",
-                                  "en":  "🌙 \"Focus Room\" (beta): open it from the pet menu to focus with Shiden Rei using the pomodoro timer. The Claude dot in the menu also shows the Claude Code connection. If Windows is not in Korean, Japanese or English, the pet now speaks English."
+                                  "ko":  "🧡 새 캐릭터 카가리 진이 왔어요 (메뉴 🎭 캐릭터). 🌙 함께 집중하는 방이 새 그림으로 바뀌고, 레이가 방 안을 걷고 앉아요 — 마우스로 잡아 옮길 수도 있어요. 창밖 시간·날씨도 고를 수 있어요. 캐릭터가 뽀모도로 자세와 쉬는 중 고유 행동을 하고, ChatGPT 옛 채팅 이름이 \"작업 중\"으로 남던 것을 고쳤어요.",
+                                  "ja":  "🧡 新キャラクターの篝ジンが登場(メニューの🎭キャラクター)。🌙「一緒に集中する部屋」が新しい絵になり、レイが部屋の中を歩いたり座ったりします。マウスでつかんで動かすこともできます。窓の外の時間帯・天気も選べます。キャラクターがポモドーロの姿勢や休憩中の固有の動きをするようになり、ChatGPTの古いチャット名が「作業中」のまま残る問題を直しました。",
+                                  "en":  "🧡 New character Kagari Jin (pet menu → 🎭 Character). 🌙 The Focus Room has new artwork, and Rei now walks and sits around the room — you can grab and move her with the mouse. You can also choose the time of day and weather outside the window. Characters now strike pomodoro poses and do their own idle actions, and old ChatGPT chat names no longer stay stuck as \"working\"."
                               }
                 },
     "feedback":  {
