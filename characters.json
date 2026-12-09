@@ -101,11 +101,11 @@
                        },
                        {
                            "id":  "lee-eoji-s2",
-                           "version":  "202612101",
+                           "version":  "202612102",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-202612101/lee-eoji-s2-202612101.prompet-char",
-                           "size":  10630914,
-                           "sha256":  "86c68275a034123bfb2e9982fd910619808c857ebb6797c3ffa7dfc2d4ad5648",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-202612102/lee-eoji-s2-202612102.prompet-char",
+                           "size":  10717196,
+                           "sha256":  "25ae60ab4d4d04294b685d23cb6c30bd652ae0b78010beea73ed739044cc17b7",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이어지 (시즌2)",
@@ -129,11 +129,11 @@
                        },
                        {
                            "id":  "lee-ruhwa-epm",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-epm-20261210/lee-ruhwa-epm-20261210.prompet-char",
-                           "size":  9131725,
-                           "sha256":  "2dc57d0b779f474090fedba287344a190f8dbddefe65b637d0a82197b4626fac",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-epm-202612101/lee-ruhwa-epm-202612101.prompet-char",
+                           "size":  9066826,
+                           "sha256":  "fa5210a2a9b9845e01d18b6c7cf11b381e311b46b855effe1088968bfc269b93",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이루화 (EP.-)",
@@ -143,11 +143,11 @@
                        },
                        {
                            "id":  "lee-ruhwa-s1",
-                           "version":  "202612101",
+                           "version":  "202612102",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s1-202612101/lee-ruhwa-s1-202612101.prompet-char",
-                           "size":  7279494,
-                           "sha256":  "c8b59fd5c402c042e2c1a0f49b026fdd5a4482558ce10c2494117cb973d7ad23",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s1-202612102/lee-ruhwa-s1-202612102.prompet-char",
+                           "size":  7289338,
+                           "sha256":  "981b20a82ca9bbe3b701c0860dfeb58636b92748f11c5fd6d238e3111fba09fd",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이루화 (시즌1)",
