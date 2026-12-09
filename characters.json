@@ -30,6 +30,20 @@
                                      }
                        },
                        {
+                           "id":  "lumia",
+                           "version":  "20261209",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lumia-20261209/lumia-20261209.prompet-char",
+                           "size":  10999859,
+                           "sha256":  "1b5fae7c0c209c9838d441aba4818765d2be738252d241fa60861f099fe9f55e",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "노테 루미아",
+                                         "ja":  "ノッテ・ルミア",
+                                         "en":  "Notte Lumia"
+                                     }
+                       },
+                       {
                            "id":  "morine",
                            "version":  "20261207",
                            "status":  "free",
