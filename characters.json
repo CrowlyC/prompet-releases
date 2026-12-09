@@ -72,6 +72,20 @@
                                      }
                        },
                        {
+                           "id":  "velmot",
+                           "version":  "20261209",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-velmot-20261209/velmot-20261209.prompet-char",
+                           "size":  8721565,
+                           "sha256":  "f351a43bb8d5ef32f611d0cadc3e1cead1b0101aa29ec3433b57efc9bad219c6",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "벨모트",
+                                         "ja":  "ヴェルモット",
+                                         "en":  "Velmot"
+                                     }
+                       },
+                       {
                            "id":  "yumeno-aira",
                            "version":  "20261208",
                            "status":  "free",
