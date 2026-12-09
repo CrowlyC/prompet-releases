@@ -2,17 +2,59 @@
     "format":  1,
     "characters":  [
                        {
-                           "id":  "do-hwaseol-s1",
-                           "version":  "202612092",
+                           "id":  "do-hwaseol-ep0",
+                           "version":  "20261210",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s1-202612092/do-hwaseol-s1-202612092.prompet-char",
-                           "size":  10310255,
-                           "sha256":  "7296667e82c58eb203f4ad33c6740a7ad860425a1b564b7c1ba9713776ab3d86",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-ep0-20261210/do-hwaseol-ep0-20261210.prompet-char",
+                           "size":  11263313,
+                           "sha256":  "2d9ed153d169d9757351ad5cec45d68fcff42ec2844630ad250bd2c925b8fe08",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "도화설 (EP.0)",
+                                         "ja":  "ト・ファソル(EP.0)",
+                                         "en":  "Do Hwaseol (EP.0)"
+                                     }
+                       },
+                       {
+                           "id":  "do-hwaseol-s1",
+                           "version":  "202612101",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s1-202612101/do-hwaseol-s1-202612101.prompet-char",
+                           "size":  10310270,
+                           "sha256":  "dfe9495d851d97be108a0b7db0b7284068026202dc4cd5a881364448559bd9a6",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "도화설 (시즌1)",
                                          "ja":  "ト・ファソル(シーズン1)",
                                          "en":  "Do Hwaseol (Season 1)"
+                                     }
+                       },
+                       {
+                           "id":  "do-hwaseol-s2",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s2-20261210/do-hwaseol-s2-20261210.prompet-char",
+                           "size":  14487837,
+                           "sha256":  "d1808572f4709329c216db0b23a4c9f1327eba874ac5bd54098780161791cff7",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "도화설 (시즌2)",
+                                         "ja":  "ト・ファソル(シーズン2)",
+                                         "en":  "Do Hwaseol (Season 2)"
+                                     }
+                       },
+                       {
+                           "id":  "do-hwaseol-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s3-20261210/do-hwaseol-s3-20261210.prompet-char",
+                           "size":  15581829,
+                           "sha256":  "05eaebc0c721e1b6d90839027c11fa68ca5921753f95785e16eb31d9e09d2c68",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "도화설 (시즌3)",
+                                         "ja":  "ト・ファソル(シーズン3)",
+                                         "en":  "Do Hwaseol (Season 3)"
                                      }
                        },
                        {
