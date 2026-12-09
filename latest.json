@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta17",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta17/Prompet-win-0.5.0-beta17.zip",
-                    "sha256":  "af3ad722cf9a6b48a51d3e74151fc54c4b8cec03bf32693d012e1ae03c1eed06",
-                    "size":  113995818,
+                    "version":  "0.5.0-beta18",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta18/Prompet-win-0.5.0-beta18.zip",
+                    "sha256":  "25b6644e27cf9deecfa14631618ef959f548365eb968243d48f0bd9441aeac42",
+                    "size":  113995816,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "도화설 시즌2·시즌3 그림을 손봤어요 (앉은 그림에 끼어 있던 조각, 손 흔들 때 얼굴이 번갈아 바뀌던 것).",
-                                  "ja":  "ト・ファソル シーズン2・シーズン3の絵を直しました(座った絵に紛れ込んでいたかけら、手を振るときに顔が交互に変わっていた点)。",
-                                  "en":  "Touched up Do Hwaseol Season 2 and Season 3 art (a stray fragment in the sitting frame, and the face flickering while waving)."
+                                  "ko":  "새 캐릭터 시안 이어지 (시즌1·시즌2·시즌3)가 왔어요. 🎭 캐릭터 → 팀 크롤리 → 성불에서 고를 수 있어요.",
+                                  "ja":  "新キャラクター試作案イ・オジ(シーズン1・2・3)が来ました。🎭 キャラクター → チーム・クローリー → 成仏から選べます。",
+                                  "en":  "New draft character Lee Eoji (Seasons 1-3). Pick from Character \u003e Team Crowly \u003e Seongbul."
                               }
                 },
     "feedback":  {
