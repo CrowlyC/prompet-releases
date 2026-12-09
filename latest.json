@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta19",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta19/Prompet-win-0.5.0-beta19.zip",
-                    "sha256":  "a3fd7500aafa8a09fae7e6b8d61238bc5ade3dafb9b426881bd47c5c6f55e5f8",
-                    "size":  113995884,
+                    "version":  "0.5.0-beta20",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta20/Prompet-win-0.5.0-beta20.zip",
+                    "sha256":  "97a7d8cc4f8585d923c9a6d03c10d738cb7329749845cd330e0a8b068a9ca27e",
+                    "size":  113995852,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 이루화 (EP.- · 시즌1 · 시즌2) 추가",
-                                  "ja":  "新キャラクター試作案イ・ルファ(EP.-・シーズン1・シーズン2)を追加",
-                                  "en":  "Added draft characters Lee Ruhwa (EP.-, Season 1, Season 2)"
+                                  "ko":  "이어지·이루화 그림 손봄 (표정 바뀔 때 머리 위치, 깜빡임)",
+                                  "ja":  "イ・オジとイ・ルファの絵を手直し(表情が変わるときの頭の位置、まばたき)",
+                                  "en":  "Touched up Lee Eoji and Lee Ruhwa art (head position between expressions, blinking)"
                               }
                 },
     "feedback":  {
