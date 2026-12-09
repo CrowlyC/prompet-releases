@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta20",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta20/Prompet-win-0.5.0-beta20.zip",
-                    "sha256":  "97a7d8cc4f8585d923c9a6d03c10d738cb7329749845cd330e0a8b068a9ca27e",
-                    "size":  113995852,
+                    "version":  "0.5.0-beta21",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta21/Prompet-win-0.5.0-beta21.zip",
+                    "sha256":  "ff95fe3837baf41f1aadc9b760c793336b866dc23030b106fc616d82f1bc5445",
+                    "size":  113995781,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "이어지·이루화 그림 손봄 (표정 바뀔 때 머리 위치, 깜빡임)",
-                                  "ja":  "イ・オジとイ・ルファの絵を手直し(表情が変わるときの頭の位置、まばたき)",
-                                  "en":  "Touched up Lee Eoji and Lee Ruhwa art (head position between expressions, blinking)"
+                                  "ko":  "이어지·이루화 그림 크기 맞춤 (걷기, 앉기, 고유 행동)",
+                                  "ja":  "イ・オジとイ・ルファの絵の大きさをそろえました(歩く・座る・固有の動き)",
+                                  "en":  "Evened out Lee Eoji and Lee Ruhwa art sizes (walking, sitting, unique actions)"
                               }
                 },
     "feedback":  {
