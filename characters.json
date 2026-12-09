@@ -101,11 +101,11 @@
                        },
                        {
                            "id":  "lee-eoji-s2",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-20261210/lee-eoji-s2-20261210.prompet-char",
-                           "size":  10726201,
-                           "sha256":  "ac82f9bf9992a9ad3df0f4c1b23564f1cb5aeed6a3f270433d92e762ccd4c16a",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-202612101/lee-eoji-s2-202612101.prompet-char",
+                           "size":  10630914,
+                           "sha256":  "86c68275a034123bfb2e9982fd910619808c857ebb6797c3ffa7dfc2d4ad5648",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이어지 (시즌2)",
@@ -115,11 +115,11 @@
                        },
                        {
                            "id":  "lee-eoji-s3",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s3-20261210/lee-eoji-s3-20261210.prompet-char",
-                           "size":  11060228,
-                           "sha256":  "ea34787542a250081764ddaa36bbef934fc54cd26c10c64fd78974ed35561ed0",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s3-202612101/lee-eoji-s3-202612101.prompet-char",
+                           "size":  10908140,
+                           "sha256":  "710de410877416c94f31449d2bb514426ba2fc9020380e358707375e668495fe",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이어지 (시즌3)",
@@ -143,11 +143,11 @@
                        },
                        {
                            "id":  "lee-ruhwa-s1",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s1-20261210/lee-ruhwa-s1-20261210.prompet-char",
-                           "size":  7567744,
-                           "sha256":  "4cf1a74b38b4741cb6be893dea1c1fe45dc9a017d7e0d49bf250e07c61f48fbc",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s1-202612101/lee-ruhwa-s1-202612101.prompet-char",
+                           "size":  7279494,
+                           "sha256":  "c8b59fd5c402c042e2c1a0f49b026fdd5a4482558ce10c2494117cb973d7ad23",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이루화 (시즌1)",
@@ -157,11 +157,11 @@
                        },
                        {
                            "id":  "lee-ruhwa-s2",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s2-20261210/lee-ruhwa-s2-20261210.prompet-char",
-                           "size":  9016129,
-                           "sha256":  "dd2486bead12f602a06a61e3c79f06f656d9fba93662946330156b012667c0a7",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s2-202612101/lee-ruhwa-s2-202612101.prompet-char",
+                           "size":  9091257,
+                           "sha256":  "c43cad497ddc87ad1a4aaabdc92b65042e8a58eb46571656a24bf9d111f9d77c",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이루화 (시즌2)",
