@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta18",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta18/Prompet-win-0.5.0-beta18.zip",
-                    "sha256":  "25b6644e27cf9deecfa14631618ef959f548365eb968243d48f0bd9441aeac42",
-                    "size":  113995816,
+                    "version":  "0.5.0-beta19",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta19/Prompet-win-0.5.0-beta19.zip",
+                    "sha256":  "a3fd7500aafa8a09fae7e6b8d61238bc5ade3dafb9b426881bd47c5c6f55e5f8",
+                    "size":  113995884,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 이어지 (시즌1·시즌2·시즌3)가 왔어요. 🎭 캐릭터 → 팀 크롤리 → 성불에서 고를 수 있어요.",
-                                  "ja":  "新キャラクター試作案イ・オジ(シーズン1・2・3)が来ました。🎭 キャラクター → チーム・クローリー → 成仏から選べます。",
-                                  "en":  "New draft character Lee Eoji (Seasons 1-3). Pick from Character \u003e Team Crowly \u003e Seongbul."
+                                  "ko":  "새 캐릭터 시안 이루화 (EP.- · 시즌1 · 시즌2) 추가",
+                                  "ja":  "新キャラクター試作案イ・ルファ(EP.-・シーズン1・シーズン2)を追加",
+                                  "en":  "Added draft characters Lee Ruhwa (EP.-, Season 1, Season 2)"
                               }
                 },
     "feedback":  {
