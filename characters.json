@@ -128,6 +128,48 @@
                                      }
                        },
                        {
+                           "id":  "lee-ruhwa-epm",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-epm-20261210/lee-ruhwa-epm-20261210.prompet-char",
+                           "size":  9131725,
+                           "sha256":  "2dc57d0b779f474090fedba287344a190f8dbddefe65b637d0a82197b4626fac",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루화 (EP.-)",
+                                         "ja":  "イ・ルファ(EP.-)",
+                                         "en":  "Lee Ruhwa (EP.-)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-ruhwa-s1",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s1-20261210/lee-ruhwa-s1-20261210.prompet-char",
+                           "size":  7567744,
+                           "sha256":  "4cf1a74b38b4741cb6be893dea1c1fe45dc9a017d7e0d49bf250e07c61f48fbc",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루화 (시즌1)",
+                                         "ja":  "イ・ルファ(シーズン1)",
+                                         "en":  "Lee Ruhwa (Season 1)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-ruhwa-s2",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s2-20261210/lee-ruhwa-s2-20261210.prompet-char",
+                           "size":  9016129,
+                           "sha256":  "dd2486bead12f602a06a61e3c79f06f656d9fba93662946330156b012667c0a7",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루화 (시즌2)",
+                                         "ja":  "イ・ルファ(シーズン2)",
+                                         "en":  "Lee Ruhwa (Season 2)"
+                                     }
+                       },
+                       {
                            "id":  "lumia",
                            "version":  "20261209",
                            "status":  "free",
