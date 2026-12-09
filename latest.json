@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta16",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta16/Prompet-win-0.5.0-beta16.zip",
-                    "sha256":  "6134ada423114410bb4ede80a4548b06d4a4aa9edb345630bd28c977733465e8",
-                    "size":  113995864,
+                    "version":  "0.5.0-beta17",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta17/Prompet-win-0.5.0-beta17.zip",
+                    "sha256":  "af3ad722cf9a6b48a51d3e74151fc54c4b8cec03bf32693d012e1ae03c1eed06",
+                    "size":  113995818,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "캐릭터 메뉴에 작품·시즌 단계가 생겼어요 (팀 크롤리 → 성불 → 시즌). 새 캐릭터 시안 도화설 EP.0·시즌2·시즌3를 캐릭터 받기에서 받을 수 있어요.",
-                                  "ja":  "キャラクターメニューに作品・シーズンの段ができました(チーム・クローリー → 成仏 → シーズン)。新キャラクター試作案ト・ファソル EP.0・シーズン2・シーズン3をキャラクターの入手から受け取れます。",
-                                  "en":  "The character menu now has series and season levels (Team Crowly → Seongbul → Season). New draft characters Do Hwaseol EP.0, Season 2 and Season 3 are available from Get characters."
+                                  "ko":  "도화설 시즌2·시즌3 그림을 손봤어요 (앉은 그림에 끼어 있던 조각, 손 흔들 때 얼굴이 번갈아 바뀌던 것).",
+                                  "ja":  "ト・ファソル シーズン2・シーズン3の絵を直しました(座った絵に紛れ込んでいたかけら、手を振るときに顔が交互に変わっていた点)。",
+                                  "en":  "Touched up Do Hwaseol Season 2 and Season 3 art (a stray fragment in the sitting frame, and the face flickering while waving)."
                               }
                 },
     "feedback":  {
