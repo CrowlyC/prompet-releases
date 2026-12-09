@@ -31,11 +31,11 @@
                        },
                        {
                            "id":  "do-hwaseol-s2",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s2-20261210/do-hwaseol-s2-20261210.prompet-char",
-                           "size":  14487837,
-                           "sha256":  "d1808572f4709329c216db0b23a4c9f1327eba874ac5bd54098780161791cff7",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s2-202612101/do-hwaseol-s2-202612101.prompet-char",
+                           "size":  14487358,
+                           "sha256":  "054a231d755c21dbef087b11f7482484ea5451a1589b0492a3ae4ea357ff9ccb",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "도화설 (시즌2)",
@@ -45,11 +45,11 @@
                        },
                        {
                            "id":  "do-hwaseol-s3",
-                           "version":  "20261210",
+                           "version":  "202612101",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s3-20261210/do-hwaseol-s3-20261210.prompet-char",
-                           "size":  15581829,
-                           "sha256":  "05eaebc0c721e1b6d90839027c11fa68ca5921753f95785e16eb31d9e09d2c68",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s3-202612101/do-hwaseol-s3-202612101.prompet-char",
+                           "size":  15578402,
+                           "sha256":  "5db7f221ae08ddf89bfa99d6b77d6ca28decefb5263d8929a96984ec8ed33a5e",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "도화설 (시즌3)",
