@@ -3,11 +3,11 @@
     "characters":  [
                        {
                            "id":  "do-hwaseol-s1",
-                           "version":  "20261209",
+                           "version":  "202612092",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s1-20261209/do-hwaseol-s1-20261209.prompet-char",
-                           "size":  10310244,
-                           "sha256":  "635073701aeb4d86e29f94cacb7af5bdd6b2fedbd51e429fc40e9fc33b67b36a",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-do-hwaseol-s1-202612092/do-hwaseol-s1-202612092.prompet-char",
+                           "size":  10310255,
+                           "sha256":  "7296667e82c58eb203f4ad33c6740a7ad860425a1b564b7c1ba9713776ab3d86",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "도화설 (시즌1)",
