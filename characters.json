@@ -87,11 +87,11 @@
                        },
                        {
                            "id":  "yumeno-aira",
-                           "version":  "20261208",
+                           "version":  "20261209",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-yumeno-aira-20261208/yumeno-aira-20261208.prompet-char",
-                           "size":  9487310,
-                           "sha256":  "7e1550a2ecb74bebd5cdb3e24f187f8463ee1cabefa8af950ea8ff7dddd8c652",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-yumeno-aira-20261209/yumeno-aira-20261209.prompet-char",
+                           "size":  10669718,
+                           "sha256":  "b701bdba78974d1880334adbb30bb275f56e74688f476725efe62863a1e0933f",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "유메노 아이라",
