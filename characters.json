@@ -86,6 +86,48 @@
                                      }
                        },
                        {
+                           "id":  "lee-eoji-s1",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s1-20261210/lee-eoji-s1-20261210.prompet-char",
+                           "size":  9064590,
+                           "sha256":  "475bb4f7582bcdf8beb7523c07030fee416cbc672b3b63f12604f04c7e67c555",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이어지 (시즌1)",
+                                         "ja":  "イ・オジ(シーズン1)",
+                                         "en":  "Lee Eoji (Season 1)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-eoji-s2",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-20261210/lee-eoji-s2-20261210.prompet-char",
+                           "size":  10726201,
+                           "sha256":  "ac82f9bf9992a9ad3df0f4c1b23564f1cb5aeed6a3f270433d92e762ccd4c16a",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이어지 (시즌2)",
+                                         "ja":  "イ・オジ(シーズン2)",
+                                         "en":  "Lee Eoji (Season 2)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-eoji-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s3-20261210/lee-eoji-s3-20261210.prompet-char",
+                           "size":  11060228,
+                           "sha256":  "ea34787542a250081764ddaa36bbef934fc54cd26c10c64fd78974ed35561ed0",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이어지 (시즌3)",
+                                         "ja":  "イ・オジ(シーズン3)",
+                                         "en":  "Lee Eoji (Season 3)"
+                                     }
+                       },
+                       {
                            "id":  "lumia",
                            "version":  "20261209",
                            "status":  "free",
