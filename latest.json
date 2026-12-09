@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta14",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta14/Prompet-win-0.5.0-beta14.zip",
-                    "sha256":  "a839bab74b4da1fd104c438332a83a73ee70d003b1378d8cc5564b7b40161147",
-                    "size":  113989013,
+                    "version":  "0.5.0-beta15",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta15/Prompet-win-0.5.0-beta15.zip",
+                    "sha256":  "f4f840ef1599667349326032f21e89f79bf20db526c8ac7c41b503f11c07fb8e",
+                    "size":  113992486,
                     "date":  "2026-12-09",
                     "notes":  {
-                                  "ko":  "작업 목록 카드에 \"끝난 것 정리\" 버튼이 생겼어요. 새 캐릭터 시안 벨모트를 받을 수 있어요.",
-                                  "ja":  "作業リストのカードに「終わったものを整理」ボタンが付きました。新キャラクターの試作案ヴェルモットを受け取れます。",
-                                  "en":  "The task list card now has a \"Clear finished\" button. New draft character Velmot is available."
+                                  "ko":  "🎭 캐릭터 메뉴가 팀별(팀 크롤리·아자라시·레이·코메론)로 나뉘었어요.",
+                                  "ja":  "🎭 キャラクターメニューがチーム別(チーム・クローリー/アザラシ/レイ/コメロン)に分かれました。",
+                                  "en":  "The 🎭 character menu is now grouped by team (Team Crowly, Azarashi, Rei, Comeron)."
                               }
                 },
     "feedback":  {
