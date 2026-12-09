@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta13",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta13/Prompet-win-0.5.0-beta13.zip",
-                    "sha256":  "70179bf303d886ec29afb619bfbd679c017c673548fe8d9ae4f99ae233941bfa",
-                    "size":  113988291,
-                    "date":  "2026-12-08",
+                    "version":  "0.5.0-beta14",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta14/Prompet-win-0.5.0-beta14.zip",
+                    "sha256":  "a839bab74b4da1fd104c438332a83a73ee70d003b1378d8cc5564b7b40161147",
+                    "size":  113989013,
+                    "date":  "2026-12-09",
                     "notes":  {
-                                  "ko":  "🦭 아자라시가 새 모습이 됐어요! 동그란 안경을 쓴 하얀 물범이에요. 커피를 마시고, 안경을 닦고, 손을 흔들고, 걸어 다녀요. 그리고 메뉴를 열 때 메모리를 훨씬 덜 써요 (약 900MB → 약 300MB).",
-                                  "ja":  "🦭 アザラシが新しい姿になりました! 丸いメガネの白いアザラシです。コーヒーを飲んだり、メガネを拭いたり、手を振ったり、歩き回ったりします。また、メニューを開いたときのメモリ使用量がぐっと減りました(約900MB → 約300MB)。",
-                                  "en":  "🦭 Azarashi has a brand-new look: a round-glasses white seal that sips coffee, polishes its glasses, waves and walks around. Opening the menu also uses far less memory (about 900MB → 300MB)."
+                                  "ko":  "작업 목록 카드에 \"끝난 것 정리\" 버튼이 생겼어요. 새 캐릭터 시안 벨모트를 받을 수 있어요.",
+                                  "ja":  "作業リストのカードに「終わったものを片付け」ボタンが付きました。新キャラクターの試作案ヴェルモットを受け取れます。",
+                                  "en":  "The task list card now has a \"Clear finished\" button. New draft character Velmot is available."
                               }
                 },
     "feedback":  {
