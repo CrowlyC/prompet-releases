@@ -212,6 +212,48 @@
                                      }
                        },
                        {
+                           "id":  "lee-ruha-epm",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruha-epm-20261210/lee-ruha-epm-20261210.prompet-char",
+                           "size":  11903593,
+                           "sha256":  "36f686c3a46d12c67ca3aabc637799ba97f2d070b66b280ec53ab10012820e19",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루하 (EP.-)",
+                                         "ja":  "イ・ルハ(EP.-)",
+                                         "en":  "Lee Ruha (EP.-)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-ruha-s1",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruha-s1-20261210/lee-ruha-s1-20261210.prompet-char",
+                           "size":  13910742,
+                           "sha256":  "264b5eed1fb8d3ecd05567893718d41a696730abc944acb9984b0a9d6254ecd2",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루하 (시즌1)",
+                                         "ja":  "イ・ルハ(シーズン1)",
+                                         "en":  "Lee Ruha (Season 1)"
+                                     }
+                       },
+                       {
+                           "id":  "lee-ruha-s23",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruha-s23-20261210/lee-ruha-s23-20261210.prompet-char",
+                           "size":  14326472,
+                           "sha256":  "028c63f9abad79aabea72d3db33401dd1e91f2920e9b848f9652095192bd3664",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이루하 (시즌2-3)",
+                                         "ja":  "イ・ルハ(シーズン2-3)",
+                                         "en":  "Lee Ruha (Season 2-3)"
+                                     }
+                       },
+                       {
                            "id":  "lee-ruhwa-epm",
                            "version":  "202612101",
                            "status":  "free",
