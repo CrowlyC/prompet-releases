@@ -101,11 +101,11 @@
                        },
                        {
                            "id":  "lee-eoji-s2",
-                           "version":  "202612102",
+                           "version":  "202612103",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-202612102/lee-eoji-s2-202612102.prompet-char",
-                           "size":  10717196,
-                           "sha256":  "25ae60ab4d4d04294b685d23cb6c30bd652ae0b78010beea73ed739044cc17b7",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-eoji-s2-202612103/lee-eoji-s2-202612103.prompet-char",
+                           "size":  10770416,
+                           "sha256":  "677587da4cf50d91cdb739d18aadde211b2ddb59ada564e8533ceb7cfcb68285",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이어지 (시즌2)",
@@ -157,11 +157,11 @@
                        },
                        {
                            "id":  "lee-ruhwa-s2",
-                           "version":  "202612101",
+                           "version":  "202612102",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s2-202612101/lee-ruhwa-s2-202612101.prompet-char",
-                           "size":  9091257,
-                           "sha256":  "c43cad497ddc87ad1a4aaabdc92b65042e8a58eb46571656a24bf9d111f9d77c",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-lee-ruhwa-s2-202612102/lee-ruhwa-s2-202612102.prompet-char",
+                           "size":  9162360,
+                           "sha256":  "18a9ca302ad9c36fad9fe02b381ee09b5b33326f2699bce729cc496681cb69e8",
                            "minApp":  "0.5.0-beta11",
                            "names":  {
                                          "ko":  "이루화 (시즌2)",
