@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta25",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta25/Prompet-win-0.5.0-beta25.zip",
-                    "sha256":  "5a77c6a86458550357cbb18ad3d5c4b0b90ae5c76ccbd5c40df4d7bb50460e3d",
-                    "size":  113995845,
+                    "version":  "0.5.0-beta26",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta26/Prompet-win-0.5.0-beta26.zip",
+                    "sha256":  "0ad3c8eb0c770edd7ba13aad8f61346ce9b81871dc21a817efb0a7cdda678b31",
+                    "size":  113995877,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 C (시즌1 · 시즌3 · 귀환): 메이드 인형 C가 세 시절의 모습으로 왔어요.",
-                                  "ja":  "新キャラクター試作案シー(シーズン1・シーズン3・帰還):メイド人形のシーが三つの時期の姿で来ました。",
-                                  "en":  "New character drafts: C (Season 1, Season 3, The Return) - the maid doll C in three eras."
+                                  "ko":  "새 캐릭터 시안 C들 (시즌3): 하나를 고르면 똑같이 생긴 메이드 인형 다섯 명이 함께 나와요.",
+                                  "ja":  "新キャラクター試作案Cたち(シーズン3):ひとつ選ぶと、同じ顔のメイド人形五人が一緒に出てきます。",
+                                  "en":  "New character draft: The Cs (Season 3) - pick one and five identical maid dolls appear together."
                               }
                 },
     "feedback":  {
