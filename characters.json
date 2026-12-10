@@ -212,6 +212,48 @@
                                      }
                        },
                        {
+                           "id":  "satanael-end",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-satanael-end-20261210/satanael-end-20261210.prompet-char",
+                           "size":  10435151,
+                           "sha256":  "cde75c2f36b52a78b4bbecf8dbd7af0606170b1f6827159c47bd09017c013b23",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "사타나엘 (완결 후)",
+                                         "ja":  "サタナエル(完結後)",
+                                         "en":  "Satanael (After the End)"
+                                     }
+                       },
+                       {
+                           "id":  "satanael-s2",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-satanael-s2-20261210/satanael-s2-20261210.prompet-char",
+                           "size":  11492411,
+                           "sha256":  "c90ed4192e6a5563c04fcc6e114ff8fd59b9cde7ad8cba58ec4454a5eb1cd7fd",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "새 천사 (시즌2)",
+                                         "ja":  "新天使(シーズン2)",
+                                         "en":  "The New Angel (Season 2)"
+                                     }
+                       },
+                       {
+                           "id":  "satanael-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-satanael-s3-20261210/satanael-s3-20261210.prompet-char",
+                           "size":  14862035,
+                           "sha256":  "7f973fea9f6b165fac2a9e436dff27c4e618da18ae43b4fe0ceb14239f4cc2c2",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "사타나엘 (시즌3)",
+                                         "ja":  "サタナエル(シーズン3)",
+                                         "en":  "Satanael (Season 3)"
+                                     }
+                       },
+                       {
                            "id":  "shiori",
                            "version":  "20261207",
                            "status":  "free",
