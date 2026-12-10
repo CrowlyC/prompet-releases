@@ -2,6 +2,48 @@
     "format":  1,
     "characters":  [
                        {
+                           "id":  "c-return",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-c-return-20261210/c-return-20261210.prompet-char",
+                           "size":  10026754,
+                           "sha256":  "111ae2c3bc41f83f6709c6ec711620938c5702e9c39d22ba0d64f446abf26608",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "C (귀환)",
+                                         "ja":  "シー(帰還)",
+                                         "en":  "C (The Return)"
+                                     }
+                       },
+                       {
+                           "id":  "c-s1",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-c-s1-20261210/c-s1-20261210.prompet-char",
+                           "size":  10544262,
+                           "sha256":  "4f8ee0deeb0b41bd7abcfa80dd52b6a3e9b399de13e32c23fb52922e59d8cb66",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "C (시즌1)",
+                                         "ja":  "シー(シーズン1)",
+                                         "en":  "C (Season 1)"
+                                     }
+                       },
+                       {
+                           "id":  "c-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-c-s3-20261210/c-s3-20261210.prompet-char",
+                           "size":  9119632,
+                           "sha256":  "346bc8d663b4d0851234624dbce5adfcff13182427627553cc86647b860ec914",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "C (시즌3)",
+                                         "ja":  "シー(シーズン3)",
+                                         "en":  "C (Season 3)"
+                                     }
+                       },
+                       {
                            "id":  "do-hwaseol-ep0",
                            "version":  "20261210",
                            "status":  "free",
