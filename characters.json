@@ -2,6 +2,20 @@
     "format":  1,
     "characters":  [
                        {
+                           "id":  "c-five-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-c-five-s3-20261210/c-five-s3-20261210.prompet-char",
+                           "size":  14465938,
+                           "sha256":  "e71a4d7626b01ba4ce3f49bcfd466fd80ef3857a7cc894b64732c2e581b4c883",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "C들 (시즌3)",
+                                         "ja":  "Cたち(シーズン3)",
+                                         "en":  "The Cs (Season 3)"
+                                     }
+                       },
+                       {
                            "id":  "c-return",
                            "version":  "20261210",
                            "status":  "free",
