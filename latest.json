@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta24",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta24/Prompet-win-0.5.0-beta24.zip",
-                    "sha256":  "0b3cbb145b19a0627838540a7d64b0979d10fe9c4b6db83d4780d3b149d07ee1",
-                    "size":  113995822,
+                    "version":  "0.5.0-beta25",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta25/Prompet-win-0.5.0-beta25.zip",
+                    "sha256":  "5a77c6a86458550357cbb18ad3d5c4b0b90ae5c76ccbd5c40df4d7bb50460e3d",
+                    "size":  113995845,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 이브 (시즌3 · 완결 후)가 들어왔어요. 캐릭터 → 팀 크롤리 → 성불 → 시즌에서 고를 수 있어요.",
-                                  "ja":  "新キャラクター試作案イヴ(シーズン3・完結後)が入りました。キャラクター → チーム・クローリー → 成仏 → シーズンから選べます。",
-                                  "en":  "New draft character Eve (Season 3 / After the End). Pick her under Character → Team Crowly → Seongbul → Season."
+                                  "ko":  "새 캐릭터 시안 C (시즌1 · 시즌3 · 귀환): 메이드 인형 C가 세 시절의 모습으로 왔어요.",
+                                  "ja":  "新キャラクター試作案シー(シーズン1・シーズン3・帰還):メイド人形のシーが三つの時期の姿で来ました。",
+                                  "en":  "New character drafts: C (Season 1, Season 3, The Return) - the maid doll C in three eras."
                               }
                 },
     "feedback":  {
