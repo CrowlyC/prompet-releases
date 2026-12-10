@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta22",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta22/Prompet-win-0.5.0-beta22.zip",
-                    "sha256":  "06f79c987e99ecaafbf07cdc60965b97984dd492b4bcea1505cbc399d50daf9d",
-                    "size":  113995857,
+                    "version":  "0.5.0-beta23",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta23/Prompet-win-0.5.0-beta23.zip",
+                    "sha256":  "393f5393a4bb708c15c16cdc4d020fcc4e588efb3dee4578b0d5b7c99663e00b",
+                    "size":  113995846,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "이어지 시즌2 표정에 눈 밑 그늘, 이루화 시즌2 의자 그림 맞춤",
-                                  "ja":  "イ・オジ(シーズン2)の表情に目の下のくま、イ・ルファ(シーズン2)の椅子の絵をそろえました",
-                                  "en":  "Lee Eoji S2 expressions now keep the under-eye shadows; Lee Ruhwa S2 chair art evened out"
+                                  "ko":  "새 캐릭터 시안 사타나엘 (시즌2 · 시즌3 · 완결 후)이 왔어요. 🎭 캐릭터 → 팀 크롤리 → 성불 → 시즌에서 고를 수 있어요.",
+                                  "ja":  "新キャラクター試作案サタナエル(シーズン2・シーズン3・完結後)が来ました。🎭 キャラクター → チーム・クローリー → 成仏 → シーズンから選べます。",
+                                  "en":  "New draft character Satanael (Season 2, Season 3, After the End). Pick it from Characters \u003e Team Crowly \u003e Seongbul \u003e Season."
                               }
                 },
     "feedback":  {
