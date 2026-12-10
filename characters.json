@@ -58,6 +58,34 @@
                                      }
                        },
                        {
+                           "id":  "eve-end",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-eve-end-20261210/eve-end-20261210.prompet-char",
+                           "size":  11022719,
+                           "sha256":  "3902499bd0d51755c9c24ba3b1f7fba79166866987006fb78e19104488818e44",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "이브 (완결 후)",
+                                         "ja":  "イヴ(完結後)",
+                                         "en":  "Eve (After the End)"
+                                     }
+                       },
+                       {
+                           "id":  "eve-s3",
+                           "version":  "20261210",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-eve-s3-20261210/eve-s3-20261210.prompet-char",
+                           "size":  11888548,
+                           "sha256":  "05d10e37bc9fb8c35a35adf0e76d562ea13bc729249630d482a89736410bf434",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "딸 (시즌3)",
+                                         "ja":  "娘(シーズン3)",
+                                         "en":  "The Daughter (Season 3)"
+                                     }
+                       },
+                       {
                            "id":  "garent",
                            "version":  "20261207",
                            "status":  "free",
