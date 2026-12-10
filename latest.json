@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta21",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta21/Prompet-win-0.5.0-beta21.zip",
-                    "sha256":  "ff95fe3837baf41f1aadc9b760c793336b866dc23030b106fc616d82f1bc5445",
-                    "size":  113995781,
+                    "version":  "0.5.0-beta22",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta22/Prompet-win-0.5.0-beta22.zip",
+                    "sha256":  "06f79c987e99ecaafbf07cdc60965b97984dd492b4bcea1505cbc399d50daf9d",
+                    "size":  113995857,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "이어지·이루화 그림 크기 맞춤 (걷기, 앉기, 고유 행동)",
-                                  "ja":  "イ・オジとイ・ルファの絵の大きさをそろえました(歩く・座る・固有の動き)",
-                                  "en":  "Evened out Lee Eoji and Lee Ruhwa art sizes (walking, sitting, unique actions)"
+                                  "ko":  "이어지 시즌2 표정에 눈 밑 그늘, 이루화 시즌2 의자 그림 맞춤",
+                                  "ja":  "イ・オジ(シーズン2)の表情に目の下のくま、イ・ルファ(シーズン2)の椅子の絵をそろえました",
+                                  "en":  "Lee Eoji S2 expressions now keep the under-eye shadows; Lee Ruhwa S2 chair art evened out"
                               }
                 },
     "feedback":  {
