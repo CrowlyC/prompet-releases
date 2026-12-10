@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta26",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta26/Prompet-win-0.5.0-beta26.zip",
-                    "sha256":  "0ad3c8eb0c770edd7ba13aad8f61346ce9b81871dc21a817efb0a7cdda678b31",
-                    "size":  113995877,
+                    "version":  "0.5.0-beta27",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta27/Prompet-win-0.5.0-beta27.zip",
+                    "sha256":  "2cfe078951f803fd066f1f922c44ac698579e7392e870270a0de73e9dfc8fab5",
+                    "size":  113995843,
                     "date":  "2026-12-10",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 C들 (시즌3): 하나를 고르면 똑같이 생긴 메이드 인형 다섯 명이 함께 나와요.",
-                                  "ja":  "新キャラクター試作案Cたち(シーズン3):ひとつ選ぶと、同じ顔のメイド人形五人が一緒に出てきます。",
-                                  "en":  "New character draft: The Cs (Season 3) - pick one and five identical maid dolls appear together."
+                                  "ko":  "새 캐릭터 시안 이루하 (EP.-·시즌1·시즌2-3): 콘트라베이스를 멘 봉마사, 악기에 깃든 푸른 영혼, 손바닥만 한 작은 영혼.",
+                                  "ja":  "新キャラクター試作案イ・ルハ(EP.-・シーズン1・シーズン2-3):コントラバスを背負った封魔師、楽器に宿る青い魂、手のひらサイズの小さな魂。",
+                                  "en":  "New draft characters Lee Ruha (EP.-, Season 1, Season 2-3): a double-bass-carrying exorcist, a blue spirit living in the bass, and a palm-sized little spirit."
                               }
                 },
     "feedback":  {
