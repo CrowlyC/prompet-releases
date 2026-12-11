@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta28",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta28/Prompet-win-0.5.0-beta28.zip",
-                    "sha256":  "f4d1ced43bafe5d2c15864fea7ea0e8dadb40f8d54ba5199a210caacf1342781",
-                    "size":  113999290,
+                    "version":  "0.5.0-beta29",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta29/Prompet-win-0.5.0-beta29.zip",
+                    "sha256":  "4da61a0e7514fd8e4e3a543a2191003bc068a43b2e9d3b81427146a9ed8afdda",
+                    "size":  113999310,
                     "date":  "2026-12-11",
                     "notes":  {
-                                  "ko":  "메뉴 아래쪽 감지 줄에서 Claude·ChatGPT·Gemini 이름을 누르면 그 앱 창이 앞으로 나와요. 꺼져 있으면 켜 줘요.",
-                                  "ja":  "メニュー下の「検知」の行で Claude・ChatGPT・Gemini の名前を押すと、そのアプリのウィンドウが前に出ます。終了しているときは起動します。",
-                                  "en":  "Click Claude, ChatGPT or Gemini in the Watching row of the menu to bring that app to the front, or start it if it is closed."
+                                  "ko":  "Claude 앱 목록 위의 요약 줄(작업 3개 입력 필요)을 채팅으로 잘못 읽어 허락 대기 알림이 자꾸 뜨던 것을 고쳤어요. 메뉴 감지 줄에서 Claude·ChatGPT·Gemini를 누르면 그 앱이 열려요.",
+                                  "ja":  "Claude アプリの一覧の上にあるまとめの行をチャットと読み間違え、許可待ちの通知が何度も出ていた問題を直しました。メニューの「検知」の行で Claude・ChatGPT・Gemini を押すと、そのアプリが開きます。",
+                                  "en":  "Fixed a repeating waiting-for-permission alert caused by reading the summary row at the top of the Claude app list as a chat. Click Claude, ChatGPT or Gemini in the Watching row of the menu to open that app."
                               }
                 },
     "feedback":  {
