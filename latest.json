@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta27",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta27/Prompet-win-0.5.0-beta27.zip",
-                    "sha256":  "2cfe078951f803fd066f1f922c44ac698579e7392e870270a0de73e9dfc8fab5",
-                    "size":  113995843,
-                    "date":  "2026-12-10",
+                    "version":  "0.5.0-beta28",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta28/Prompet-win-0.5.0-beta28.zip",
+                    "sha256":  "f4d1ced43bafe5d2c15864fea7ea0e8dadb40f8d54ba5199a210caacf1342781",
+                    "size":  113999290,
+                    "date":  "2026-12-11",
                     "notes":  {
-                                  "ko":  "새 캐릭터 시안 이루하 (EP.-·시즌1·시즌2-3): 콘트라베이스를 멘 봉마사, 악기에 깃든 푸른 영혼, 손바닥만 한 작은 영혼.",
-                                  "ja":  "新キャラクター試作案イ・ルハ(EP.-・シーズン1・シーズン2-3):コントラバスを背負った封魔師、楽器に宿る青い魂、手のひらサイズの小さな魂。",
-                                  "en":  "New draft characters Lee Ruha (EP.-, Season 1, Season 2-3): a double-bass-carrying exorcist, a blue spirit living in the bass, and a palm-sized little spirit."
+                                  "ko":  "메뉴 아래쪽 감지 줄에서 Claude·ChatGPT·Gemini 이름을 누르면 그 앱 창이 앞으로 나와요. 꺼져 있으면 켜 줘요.",
+                                  "ja":  "メニュー下の「検知」の行で Claude・ChatGPT・Gemini の名前を押すと、そのアプリのウィンドウが前に出ます。終了しているときは起動します。",
+                                  "en":  "Click Claude, ChatGPT or Gemini in the Watching row of the menu to bring that app to the front, or start it if it is closed."
                               }
                 },
     "feedback":  {
