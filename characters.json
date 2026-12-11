@@ -394,6 +394,20 @@
                                      }
                        },
                        {
+                           "id":  "tessel",
+                           "version":  "20261212",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-tessel-20261212/tessel-20261212.prompet-char",
+                           "size":  10726221,
+                           "sha256":  "395d7137832ea3f2ab594c50228d2d95bb3c3213889e7a083b2548277a6e132b",
+                           "minApp":  "0.5.0-beta11",
+                           "names":  {
+                                         "ko":  "테셀",
+                                         "ja":  "テセル",
+                                         "en":  "Tessel"
+                                     }
+                       },
+                       {
                            "id":  "velmot",
                            "version":  "20261209",
                            "status":  "free",
