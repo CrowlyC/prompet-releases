@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta30",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta30/Prompet-win-0.5.0-beta30.zip",
-                    "sha256":  "e6f8255ea3470310a6bca8c9166be5c59e2bb2068e6fbb876bb2de324a6f00ad",
-                    "size":  113999505,
+                    "version":  "0.5.0-beta31",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta31/Prompet-win-0.5.0-beta31.zip",
+                    "sha256":  "a57a17ba7579cc373f5ff6defec35322db575ab2d1e1609ac4cf1eb68c0b97be",
+                    "size":  116570744,
                     "date":  "2026-12-12",
                     "notes":  {
-                                  "ko":  "업데이트가 잘 안 되면 원래 판으로 돌아와요 (이번 판부터 다음 업데이트에 적용). 펫이 앱 화면을 읽을 수 없을 때는 작업 중 대신 회색 ? 배지로 보여요. 일본어·영어 Claude 앱의 입력 필요 상태도 알아봐요.",
-                                  "ja":  "アップデートがうまくいかないときは元のバージョンに戻ります(このバージョンから次のアップデートで有効)。ペットがアプリの画面を読めないときは、作業中の代わりに灰色の?バッジで表示します。日本語・英語の Claude アプリの「入力が必要です」も検知します。",
-                                  "en":  "If an update fails to start, Prompet goes back to the previous version (from this version on). When the pet cannot read an app window, it shows a gray ? badge instead of Working. Also detects the Needs input state in Japanese and English Claude apps."
+                                  "ko":  "함께 집중하는 방이 새로워졌어요. 레이가 창가 책상에 앉아 노트북으로 일하고, 집중하는 동안 타자를 치다 손을 쉬고, 눈을 깜빡이며 숨을 쉬어요. 쉬는 시간에는 고개를 들어 말을 걸어요. 키보드 소리는 레이가 타자를 칠 때만 들려요.",
+                                  "ja":  "「一緒に集中する部屋」が新しくなりました。レイが窓辺の机に座ってノートパソコンで仕事をし、集中中はタイピングしたり手を休めたり、まばたきや呼吸もします。休憩中は顔を上げて話しかけます。キーボードの音は、レイがタイピングしているときだけ聞こえます。",
+                                  "en":  "The Focus room is new: Rei sits at a desk by the window and works on a laptop. While you focus she types, rests her hands, blinks and breathes; on breaks she looks up and talks to you. The keyboard sound plays only while she types."
                               }
                 },
     "feedback":  {
