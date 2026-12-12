@@ -156,6 +156,20 @@
                                      }
                        },
                        {
+                           "id":  "kkobul",
+                           "version":  "1.0.1",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-kkobul-1.0.1/kkobul-1.0.1.prompet-char",
+                           "size":  13972312,
+                           "sha256":  "bf8374efcc292dfe6a52c4113940c433d49e3013359ae9b43be7fd2c98b796eb",
+                           "minApp":  "0.5.0-beta31",
+                           "names":  {
+                                         "ko":  "꼬불",
+                                         "ja":  "コブル",
+                                         "en":  "Kkobul"
+                                     }
+                       },
+                       {
                            "id":  "kohaku",
                            "version":  "20261207",
                            "status":  "free",
@@ -321,6 +335,20 @@
                                          "ko":  "모리네",
                                          "ja":  "モリネ",
                                          "en":  "Morine"
+                                     }
+                       },
+                       {
+                           "id":  "notch2",
+                           "version":  "1.0.0",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-notch2-1.0.0/notch2-1.0.0.prompet-char",
+                           "size":  14599583,
+                           "sha256":  "e1ada9e9edbfcfa0f84ddb02dde5cd52d19c822b6edcdf0dfd217ea55d24e54f",
+                           "minApp":  "0.5.0-beta31",
+                           "names":  {
+                                         "ko":  "노치2",
+                                         "ja":  "ノッチ2",
+                                         "en":  "Notch 2"
                                      }
                        },
                        {
