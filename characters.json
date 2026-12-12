@@ -422,6 +422,20 @@
                                      }
                        },
                        {
+                           "id":  "sweep",
+                           "version":  "1.0.0",
+                           "status":  "free",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-sweep-1.0.0/sweep-1.0.0.prompet-char",
+                           "size":  14216292,
+                           "sha256":  "d83e813bbc3b37d9be33052def9e1c958d61cbce449389adc4183b1b63100729",
+                           "minApp":  "0.5.0-beta31",
+                           "names":  {
+                                         "ko":  "스위프",
+                                         "ja":  "スイープ",
+                                         "en":  "SWEEP"
+                                     }
+                       },
+                       {
                            "id":  "tessel",
                            "version":  "20261212",
                            "status":  "free",
