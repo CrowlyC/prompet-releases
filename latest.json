@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta54",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta54/Prompet-win-0.5.0-beta54.zip",
-                    "sha256":  "93394629a31ca79d84d3c5390d63791b2df6bcabe7816bc050c7d65f1ec276d0",
-                    "size":  121979949,
+                    "version":  "0.5.0-beta55",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta55/Prompet-win-0.5.0-beta55.zip",
+                    "sha256":  "f49b3d03bfa5ee76e4c5c5de7678c130b3f25be82cc1efb5a7a8c9ebd3e50ecd",
+                    "size":  121980368,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방: 잠깐 멈춤·계속하기 단추를 눌러도 레이가 한마디 해요.",
-                                  "ja":  "「一緒に集中する部屋」：一時停止・再開ボタンでもレイがひとこと話します。",
-                                  "en":  "Focus room: Rei now says a line when you use the Pause/Resume buttons too."
+                                  "ko":  "함께 집중하는 방: 레이를 누르면 혼잣말·쉬는 시간 잡담·오늘 기록 이야기까지 더 여러 가지 말을 해요. 멈춤·계속하기 단추에도 한마디.",
+                                  "ja":  "「一緒に集中する部屋」：レイを押すと、ひとりごと・休憩中の雑談・今日の記録の話など、いろいろ話します。一時停止・再開ボタンでもひとこと。",
+                                  "en":  "Focus room: tapping Rei now draws from more lines (work murmurs, break chat, today\u0027s record). Pause/Resume buttons also get a line."
                               }
                 },
     "feedback":  {
