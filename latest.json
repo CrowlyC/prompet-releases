@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta48",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta48/Prompet-win-0.5.0-beta48.zip",
-                    "sha256":  "13c78e8722785b7cdf3fc71dea6a92009e72c69bd4333b410c09e90d1a9d9a1b",
-                    "size":  121907019,
+                    "version":  "0.5.0-beta49",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta49/Prompet-win-0.5.0-beta49.zip",
+                    "sha256":  "1ae3ed0ef7a3ab66aa6234848884b5c3fe1cb32adb4b3f742ffd25a1b085f03d",
+                    "size":  121960386,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "쉬는 시간엔 레이가 헤드폰을 목에 걸고 머그를 들고 쉬어요.",
-                                  "ja":  "休憩中は、レイがヘッドホンを首にかけてマグを持ってくつろぎます。",
-                                  "en":  "Focus room: Rei now takes breaks with headphones around her neck and a mug."
+                                  "ko":  "쉬는 시간의 레이도 눈을 깜빡이고, 가끔 눈을 감고 편히 쉬어요.",
+                                  "ja":  "休憩中のレイもまばたきをして、ときどき目を閉じてゆっくり休みます。",
+                                  "en":  "Focus room: Rei blinks during breaks too."
                               }
                 },
     "feedback":  {
