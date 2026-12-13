@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta43",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta43/Prompet-win-0.5.0-beta43.zip",
-                    "sha256":  "564a81b3a10bdb3c3be3f434a74b8d8f328839494e03e4ea112fce64b8232e53",
-                    "size":  119712653,
+                    "version":  "0.5.0-beta44",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta44/Prompet-win-0.5.0-beta44.zip",
+                    "sha256":  "f1bf24c73b244a7d602c07b8cc0ad9691102aeb916fd290c255d5fe78fca4759",
+                    "size":  119713895,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방의 움직임이 더 또렷해졌어요. 창밖과 방이 더 크게 움직이고, 레이의 숨쉬기와 흔들림도 잘 보여요.",
-                                  "ja":  "「一緒に集中する部屋」の動きがよりはっきりしました。窓の外と部屋がより大きく動き、レイの呼吸や揺れもよく分かります。",
-                                  "en":  "Focus room: stronger parallax, breathing and sway."
+                                  "ko":  "함께 집중하는 방에서 레이의 머리카락이 살랑살랑 흔들려요.",
+                                  "ja":  "「一緒に集中する部屋」で、レイの髪がさらさらと揺れるようになりました。",
+                                  "en":  "Focus room: Rei\u0027s hair now sways gently."
                               }
                 },
     "feedback":  {
