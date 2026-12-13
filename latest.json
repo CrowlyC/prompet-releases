@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta40",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta40/Prompet-win-0.5.0-beta40.zip",
-                    "sha256":  "b0d4c5f127cdcb0665975f44d81ce30d7244e0e984e2390765a763f43640d6ea",
-                    "size":  119714001,
+                    "version":  "0.5.0-beta41",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta41/Prompet-win-0.5.0-beta41.zip",
+                    "sha256":  "615105e2acbb4fb2af74223d11d0adcbab123bfde1d7db113052af2c8f66d38d",
+                    "size":  119713508,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방이 새 화면이 됐어요. 방이 창 전체를 채우고, 작은 창으로 레이를 가까이 띄워 둘 수 있고, 집중할 때마다 원고가 한 쪽씩 쌓여요.",
-                                  "ja":  "「一緒に集中する部屋」が新しい画面に。部屋がウィンドウいっぱいに広がり、小さなウィンドウでレイを近くに置いておけます。集中するたびに原稿が1ページずつ積み上がります。",
-                                  "en":  "Focus room redesign: full-window scene, mini always-on-top window with a close-up of Rei, and script pages that pile up with each focus session."
+                                  "ko":  "함께 집중하는 방에서 레이가 더 크게, 가까이 보여요. 넓은 창에서도 레이를 중심으로 당겨 보여 줘요.",
+                                  "ja":  "「一緒に集中する部屋」で、レイがより大きく近くに見えるようになりました。広いウィンドウでもレイを中心に寄せて映します。",
+                                  "en":  "Focus room: Rei now appears larger and closer, even in wide windows."
                               }
                 },
     "feedback":  {
