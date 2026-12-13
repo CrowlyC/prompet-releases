@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta38",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta38/Prompet-win-0.5.0-beta38.zip",
-                    "sha256":  "98b54db02f53b25a2616ae1e18f2426b44ba41987bad24f69684f6605af12138",
-                    "size":  119712399,
+                    "version":  "0.5.0-beta39",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta39/Prompet-win-0.5.0-beta39.zip",
+                    "sha256":  "187a9218549105edd2b01542e92f7dab6d28fa5dd4ed04cefea3b6f9b76288ff",
+                    "size":  119715553,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에 전용 타이머가 생겼어요. 펫 뽀모도로와 따로 돌고 시간도 방에서 골라요. 펫 뽀모도로 시간 설정이 바로 안 먹던 문제도 고쳤어요.",
-                                  "ja":  "「一緒に集中する部屋」に専用タイマーがつきました。ペットのポモドーロとは別に動き、時間も部屋で選べます。ポモドーロの時間設定がすぐ反映されなかった問題も直しました。",
-                                  "en":  "The focus room now has its own timer, separate from the pet pomodoro. Fixed pomodoro length not applying until restart."
+                                  "ko":  "함께 집중하는 방에서 집중·휴식이 끝나면 큰 알림과 종소리로 확실히 알려 줘요. 멈춤 중에도 집중 시간이면 레이가 작업 자세로 기다려요.",
+                                  "ja":  "「一緒に集中する部屋」で集中・休憩が終わると、大きなお知らせとベルの音でしっかり知らせます。一時停止中も集中時間ならレイは作業姿勢で待ちます。",
+                                  "en":  "Focus room: clear end-of-phase alert (big card, bell, taskbar flash). Rei keeps her work pose while paused."
                               }
                 },
     "feedback":  {
