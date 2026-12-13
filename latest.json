@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta32",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta32/Prompet-win-0.5.0-beta32.zip",
-                    "sha256":  "6968081068109b77b8ac2fd62a485b23dba353a35e0047b0278d237dc6a36e46",
-                    "size":  116864599,
+                    "version":  "0.5.0-beta33",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta33/Prompet-win-0.5.0-beta33.zip",
+                    "sha256":  "d7b19e1e2da9d3cf5dc399c645f0d68e72a696964fff04c61f2dbb02a7836e10",
+                    "size":  117128304,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방: 레이가 눈웃음·미소를 짓고 말할 때 입이 부드럽게 움직여요. 타자 손이 다양해지고, AI 허락 요청이 오면 고개를 들어 알려 줘요. 방을 여는 동안 바탕 화면 펫은 잠깐 숨어요.",
-                                  "ja":  "一緒に集中する部屋: レイが目を細めて笑ったりほほえんだりし、話すときの口がなめらかに動きます。タイピングの手が増え、AIの許可リクエストが届くと顔を上げて知らせます。部屋を開いている間、デスクトップのペットはいったん隠れます。",
-                                  "en":  "Focus room: Rei now smiles with her eyes and mouth, talks with smoother mouth shapes, types with more hand poses, and looks up when an AI asks for permission. The desktop pet hides while the room is open."
+                                  "ko":  "함께 집중하는 방의 배경을 새 그림으로 바꿨어요. 더 어둡고 아늑한 방에 스탠드 빛이 책상 위로 퍼져요. 레이 자리와 창밖은 그대로예요.",
+                                  "ja":  "「一緒に集中する部屋」の背景が新しくなりました。少し暗く落ち着いた部屋に、デスクライトの光が机に広がります。レイの席と窓の外はそのままです。",
+                                  "en":  "The Focus room has a new background: a darker, cozier room with warm desk-lamp light. Rei\u0027s seat and the window view are unchanged."
                               }
                 },
     "feedback":  {
