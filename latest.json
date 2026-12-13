@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta55",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta55/Prompet-win-0.5.0-beta55.zip",
-                    "sha256":  "f49b3d03bfa5ee76e4c5c5de7678c130b3f25be82cc1efb5a7a8c9ebd3e50ecd",
-                    "size":  121980368,
+                    "version":  "0.5.0-beta56",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta56/Prompet-win-0.5.0-beta56.zip",
+                    "sha256":  "6084760218887fc15cc997eedfc9b1e5efbbd7a369eca9708e8dfe6122a27917",
+                    "size":  126904340,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방: 레이를 누르면 혼잣말·쉬는 시간 잡담·오늘 기록 이야기까지 더 여러 가지 말을 해요. 멈춤·계속하기 단추에도 한마디.",
-                                  "ja":  "「一緒に集中する部屋」：レイを押すと、ひとりごと・休憩中の雑談・今日の記録の話など、いろいろ話します。一時停止・再開ボタンでもひとこと。",
-                                  "en":  "Focus room: tapping Rei now draws from more lines (work murmurs, break chat, today\u0027s record). Pause/Resume buttons also get a line."
+                                  "ko":  "함께 집중하는 방에 음악이 생겼어요. 첫 곡 \"Night Shift Notes\" — 방 설정(⚙)의 \"음악\"에서 크기를 맞추거나 끌 수 있어요.",
+                                  "ja":  "「一緒に集中する部屋」に音楽が流れるようになりました。最初の曲は「Night Shift Notes」— 部屋の設定(⚙)の「音楽」で音量を変えたり止めたりできます。",
+                                  "en":  "Focus room now has music. First track: \"Night Shift Notes\" — adjust or mute it under Music in the room settings (⚙)."
                               }
                 },
     "feedback":  {
