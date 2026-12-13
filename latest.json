@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta46",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta46/Prompet-win-0.5.0-beta46.zip",
-                    "sha256":  "aec5ccbbbfd0c6a3138ad4d102c7879fee745e1c02819825aea7e9535afe262a",
-                    "size":  120071993,
+                    "version":  "0.5.0-beta47",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta47/Prompet-win-0.5.0-beta47.zip",
+                    "sha256":  "1cd9f6c3417b7c0f09ec508922946f8fc121aa35cfbff024aa3190eaf29aadd0",
+                    "size":  120078373,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방이 집중할 때와 쉴 때 다른 분위기가 돼요.",
-                                  "ja":  "「一緒に集中する部屋」が、集中中と休憩中で違う雰囲気になりました。",
-                                  "en":  "Focus room: focus and break now have different moods (screen light vs. warm lamp)."
+                                  "ko":  "함께 집중하는 방 화면이 레이 재킷처럼 바뀌었어요.",
+                                  "ja":  "「一緒に集中する部屋」の画面が、レイのジャケット風になりました。",
+                                  "en":  "Focus room: new jacket-patch look (pixel clock, cat patch, gold zipper bar)."
                               }
                 },
     "feedback":  {
