@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta49",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta49/Prompet-win-0.5.0-beta49.zip",
-                    "sha256":  "1ae3ed0ef7a3ab66aa6234848884b5c3fe1cb32adb4b3f742ffd25a1b085f03d",
-                    "size":  121960386,
+                    "version":  "0.5.0-beta50",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta50/Prompet-win-0.5.0-beta50.zip",
+                    "sha256":  "0e2d218a2635a04f547054f34ab2b8b02674a2a714b95e1d96ab3094359c9c8b",
+                    "size":  121960145,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "쉬는 시간의 레이도 눈을 깜빡이고, 가끔 눈을 감고 편히 쉬어요.",
-                                  "ja":  "休憩中のレイもまばたきをして、ときどき目を閉じてゆっくり休みます。",
-                                  "en":  "Focus room: Rei blinks during breaks too."
+                                  "ko":  "함께 집중하는 방의 레이가 더 차분하게 움직여요.",
+                                  "ja":  "「一緒に集中する部屋」のレイの動きが落ち着きました。",
+                                  "en":  "Focus room: Rei moves more calmly."
                               }
                 },
     "feedback":  {
