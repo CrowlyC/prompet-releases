@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta41",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta41/Prompet-win-0.5.0-beta41.zip",
-                    "sha256":  "615105e2acbb4fb2af74223d11d0adcbab123bfde1d7db113052af2c8f66d38d",
-                    "size":  119713508,
+                    "version":  "0.5.0-beta42",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta42/Prompet-win-0.5.0-beta42.zip",
+                    "sha256":  "a13629fb4b653be950cda5d44dbf6ec29a81fffe183661e61cd5ee00d4096920",
+                    "size":  119712640,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에서 레이가 더 크게, 가까이 보여요. 넓은 창에서도 레이를 중심으로 당겨 보여 줘요.",
-                                  "ja":  "「一緒に集中する部屋」で、レイがより大きく近くに見えるようになりました。広いウィンドウでもレイを中心に寄せて映します。",
-                                  "en":  "Focus room: Rei now appears larger and closer, even in wide windows."
+                                  "ko":  "함께 집중하는 방이 살아 움직여요. 마우스를 움직이면 창밖과 방이 따로 움직여 깊이가 느껴지고, 레이가 천천히 숨 쉬며 살짝 흔들려요.",
+                                  "ja":  "「一緒に集中する部屋」が生き生きと動くようになりました。マウスを動かすと窓の外と部屋が別々に動いて奥行きが出て、レイはゆっくり呼吸しながら小さく揺れます。",
+                                  "en":  "Focus room comes alive: depth parallax with the mouse, Rei breathes and sways gently."
                               }
                 },
     "feedback":  {
