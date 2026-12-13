@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta44",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta44/Prompet-win-0.5.0-beta44.zip",
-                    "sha256":  "f1bf24c73b244a7d602c07b8cc0ad9691102aeb916fd290c255d5fe78fca4759",
-                    "size":  119713895,
+                    "version":  "0.5.0-beta45",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta45/Prompet-win-0.5.0-beta45.zip",
+                    "sha256":  "37c7c79cd88d94fda3d00ecfa55cf8981aa6b15ec8c0382cc37ef07ba4ca2c57",
+                    "size":  120072680,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에서 레이의 머리카락이 살랑살랑 흔들려요.",
-                                  "ja":  "「一緒に集中する部屋」で、レイの髪がさらさらと揺れるようになりました。",
-                                  "en":  "Focus room: Rei\u0027s hair now sways gently."
+                                  "ko":  "함께 집중하는 방에서 레이 양옆이 뚝 잘려 보이던 것을 고쳤어요.",
+                                  "ja":  "「一緒に集中する部屋」で、レイの左右の端が切れて見えていたのを直しました。",
+                                  "en":  "Focus room: Rei\u0027s hair and sleeves no longer look cut off at the sides."
                               }
                 },
     "feedback":  {
