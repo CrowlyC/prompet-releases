@@ -1,9 +1,9 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta56",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta56/Prompet-win-0.5.0-beta56.zip",
-                    "sha256":  "6084760218887fc15cc997eedfc9b1e5efbbd7a369eca9708e8dfe6122a27917",
-                    "size":  126904340,
+                    "version":  "0.5.0-beta57",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta57/Prompet-win-0.5.0-beta57.zip",
+                    "sha256":  "bf0e1dc8a1b1f97961d33da626d3146fa18d6b0144e4d6ef63540618069c76a8",
+                    "size":  126904433,
                     "date":  "2026-12-13",
                     "notes":  {
                                   "ko":  "함께 집중하는 방에 음악이 생겼어요. 첫 곡 \"Night Shift Notes\" — 방 설정(⚙)의 \"음악\"에서 크기를 맞추거나 끌 수 있어요.",
