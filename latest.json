@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta35",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta35/Prompet-win-0.5.0-beta35.zip",
-                    "sha256":  "debe8fb56e2e9bb0f53e710625aa3de104125f142aa6217ac2c8f40de7fc0c31",
-                    "size":  116956993,
+                    "version":  "0.5.0-beta36",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta36/Prompet-win-0.5.0-beta36.zip",
+                    "sha256":  "6daf70920e215b1ebfbe7bfe04d50cd5c834771a20f1be804f04e5d748af0d2a",
+                    "size":  117842281,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에서 레이의 말이 말풍선 대신 책상 아래 자막으로 나와요. 한 글자씩 나타나요.",
-                                  "ja":  "「一緒に集中する部屋」で、レイのセリフが吹き出しではなく机の下に字幕で表示されます。一文字ずつ現れます。",
-                                  "en":  "In the Focus room, Rei now speaks in subtitles under the desk instead of speech bubbles."
+                                  "ko":  "함께 집중하는 방의 자막이 레트로 게임 같은 픽셀 글꼴(갈무리)로 바뀌었어요.",
+                                  "ja":  "「一緒に集中する部屋」の字幕がレトロゲームのようなピクセルフォント(Galmuri)になりました。",
+                                  "en":  "Focus room subtitles now use the pixel font Galmuri for a retro game look."
                               }
                 },
     "feedback":  {
