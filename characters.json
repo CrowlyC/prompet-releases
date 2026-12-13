@@ -479,11 +479,11 @@
                        },
                        {
                            "id":  "zwi",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "status":  "free",
-                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-zwi-1.0.0/zwi-1.0.0.prompet-char",
-                           "size":  11455627,
-                           "sha256":  "1a682f1a94623f86b1d25cbb67dcd7f19860f62abc5dc84720c39d42db78a9fb",
+                           "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/char-zwi-1.0.1/zwi-1.0.1.prompet-char",
+                           "size":  11455639,
+                           "sha256":  "893b5d812228ca86673b8782162f48b470ebc19f1bf71d54667772b33477cd11",
                            "minApp":  "0.5.0-beta49",
                            "names":  {
                                          "ko":  "즈위",
