@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta45",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta45/Prompet-win-0.5.0-beta45.zip",
-                    "sha256":  "37c7c79cd88d94fda3d00ecfa55cf8981aa6b15ec8c0382cc37ef07ba4ca2c57",
-                    "size":  120072680,
+                    "version":  "0.5.0-beta46",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta46/Prompet-win-0.5.0-beta46.zip",
+                    "sha256":  "aec5ccbbbfd0c6a3138ad4d102c7879fee745e1c02819825aea7e9535afe262a",
+                    "size":  120071993,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에서 레이 양옆이 뚝 잘려 보이던 것을 고쳤어요.",
-                                  "ja":  "「一緒に集中する部屋」で、レイの左右の端が切れて見えていたのを直しました。",
-                                  "en":  "Focus room: Rei\u0027s hair and sleeves no longer look cut off at the sides."
+                                  "ko":  "함께 집중하는 방이 집중할 때와 쉴 때 다른 분위기가 돼요.",
+                                  "ja":  "「一緒に集中する部屋」が、集中中と休憩中で違う雰囲気になりました。",
+                                  "en":  "Focus room: focus and break now have different moods (screen light vs. warm lamp)."
                               }
                 },
     "feedback":  {
