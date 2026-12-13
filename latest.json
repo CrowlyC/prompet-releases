@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta61",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta61/Prompet-win-0.5.0-beta61.zip",
-                    "sha256":  "f898841c2fc971189a36062096f374ac2d9e43366f66cf85e5800e6ce8e190c4",
-                    "size":  126915009,
+                    "version":  "0.5.0-beta62",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta62/Prompet-win-0.5.0-beta62.zip",
+                    "sha256":  "8712ff50cae401a2e5a9f2f87f58aa63c1af3f0fc52c3e56e05f098ecc185749",
+                    "size":  127529675,
                     "date":  "2026-12-14",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에 진짜 이야기가 들어왔어요. 레이의 첫 방송 전날 밤 이야기 「기동 전야」 1~3화예요 (글 Mo.K).",
-                                  "ja":  "「一緒に集中する部屋」に本当のストーリーが入りました。レイの初配信前夜の物語「起動前夜」第1〜3話です(シナリオ Mo.K)。",
-                                  "en":  "Focus room now has its real story: episodes 1-3 of \"The Night Before Boot\", the night before Rei\u0027s first stream (story by Mo.K)."
+                                  "ko":  "이야기 속 레이의 표정이 다양해졌어요. 의기양양, 뾰로통, 깜짝 놀람, 활짝 웃음, 다정함 등 대사에 맞춰 얼굴이 바뀌어요.",
+                                  "ja":  "ストーリー中のレイの表情が豊かになりました。得意げ、不機嫌、驚き、大笑い、優しい顔など、セリフに合わせて表情が変わります。",
+                                  "en":  "Rei now has many more expressions during stories: smug, pouting, surprised, laughing, gentle and more, matching each line."
                               }
                 },
     "feedback":  {
