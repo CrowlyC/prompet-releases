@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta37",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta37/Prompet-win-0.5.0-beta37.zip",
-                    "sha256":  "6e8de47054670eb90c04a1c45453372232ba7be0a0613bdd2bfcec8aab9bcece",
-                    "size":  119710781,
+                    "version":  "0.5.0-beta38",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta38/Prompet-win-0.5.0-beta38.zip",
+                    "sha256":  "98b54db02f53b25a2616ae1e18f2426b44ba41987bad24f69684f6605af12138",
+                    "size":  119712399,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방의 자막 글꼴을 Pretendard로 바꿨어요. 한국어와 일본어 모두 또렷하게 보여요.",
-                                  "ja":  "「一緒に集中する部屋」の字幕フォントをPretendardにしました。日本語も韓国語もくっきり表示されます。",
-                                  "en":  "Focus room subtitles now use the Pretendard font."
+                                  "ko":  "함께 집중하는 방에 전용 타이머가 생겼어요. 펫 뽀모도로와 따로 돌고 시간도 방에서 골라요. 펫 뽀모도로 시간 설정이 바로 안 먹던 문제도 고쳤어요.",
+                                  "ja":  "「一緒に集中する部屋」に専用タイマーがつきました。ペットのポモドーロとは別に動き、時間も部屋で選べます。ポモドーロの時間設定がすぐ反映されなかった問題も直しました。",
+                                  "en":  "The focus room now has its own timer, separate from the pet pomodoro. Fixed pomodoro length not applying until restart."
                               }
                 },
     "feedback":  {
