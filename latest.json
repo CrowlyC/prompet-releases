@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta53",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta53/Prompet-win-0.5.0-beta53.zip",
-                    "sha256":  "307342a329717d79f851981de0ea55a71cf374a38017f13271d23f65f4bae3a2",
-                    "size":  121979724,
+                    "version":  "0.5.0-beta54",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta54/Prompet-win-0.5.0-beta54.zip",
+                    "sha256":  "93394629a31ca79d84d3c5390d63791b2df6bcabe7816bc050c7d65f1ec276d0",
+                    "size":  121979949,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "일본어로 쓸 때 레이가 사용자를 늘 「人類」라고 불러요.",
-                                  "ja":  "レイはユーザーをいつも「人類」と呼ぶようになりました。",
-                                  "en":  "Japanese: Rei now always calls you 人類 (humankind)."
+                                  "ko":  "함께 집중하는 방: 잠깐 멈춤·계속하기 단추를 눌러도 레이가 한마디 해요.",
+                                  "ja":  "「一緒に集中する部屋」：一時停止・再開ボタンでもレイがひとこと話します。",
+                                  "en":  "Focus room: Rei now says a line when you use the Pause/Resume buttons too."
                               }
                 },
     "feedback":  {
