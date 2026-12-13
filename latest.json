@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta63",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta63/Prompet-win-0.5.0-beta63.zip",
-                    "sha256":  "707d3a647f2c9c3e6b2e75d253c91f7b2eec5d44270e0c8de58898eb36385e8f",
-                    "size":  133538531,
+                    "version":  "0.5.0-beta64",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta64/Prompet-win-0.5.0-beta64.zip",
+                    "sha256":  "dd244a16436e38f3ee8b6c3ef468ae8d3d1970b47af1453f7468ff2b7745607c",
+                    "size":  133535717,
                     "date":  "2026-12-14",
                     "notes":  {
-                                  "ko":  "이야기 결정적인 장면에 CG 3장 (1화 자기소개, 2화 18분!?, 3화 재미있어지기 시작했군)",
-                                  "ja":  "ストーリーの決定的な場面に一枚絵(CG)を3枚追加（第1話の自己紹介、第2話「18分!?」、第3話「面白くなってきたぞ」）",
-                                  "en":  "Three full-screen illustrations (CGs) at the key moments of story episodes 1-3"
+                                  "ko":  "이야기에 쉼: 레이가 말을 멈추는 대목에서 점이 천천히, 생각하는 대목에선 잠깐 멈춤",
+                                  "ja":  "ストーリーに「間」を追加：言葉を止める場面では点がゆっくり、考え込む場面では少し間を置きます",
+                                  "en":  "Story pauses: Rei\u0027s silent moments now play out slowly, with a beat before she continues"
                               }
                 },
     "feedback":  {
