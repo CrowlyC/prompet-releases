@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta60",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta60/Prompet-win-0.5.0-beta60.zip",
-                    "sha256":  "ee901ced244829df72d8c7f4bb5fd99663b67d84455edb5c27659954d339e3aa",
-                    "size":  126910653,
+                    "version":  "0.5.0-beta61",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta61/Prompet-win-0.5.0-beta61.zip",
+                    "sha256":  "f898841c2fc971189a36062096f374ac2d9e43366f66cf85e5800e6ce8e190c4",
+                    "size":  126915009,
                     "date":  "2026-12-14",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방 이야기 1화가 첫 집중을 끝내면 바로 열려요. 다음 이야기는 원고 한 화(12쪽)마다 하나씩 열려요.",
-                                  "ja":  "「一緒に集中する部屋」のストーリー第1話が、最初の集中を終えるとすぐ開くようになりました。次の話は原稿一話分(12ページ)ごとに開きます。",
-                                  "en":  "Focus room story episode 1 now opens after your first focus session. Later episodes open every 12 pages."
+                                  "ko":  "함께 집중하는 방에 진짜 이야기가 들어왔어요. 레이의 첫 방송 전날 밤 이야기 「기동 전야」 1~3화예요 (글 Mo.K).",
+                                  "ja":  "「一緒に集中する部屋」に本当のストーリーが入りました。レイの初配信前夜の物語「起動前夜」第1〜3話です(シナリオ Mo.K)。",
+                                  "en":  "Focus room now has its real story: episodes 1-3 of \"The Night Before Boot\", the night before Rei\u0027s first stream (story by Mo.K)."
                               }
                 },
     "feedback":  {
