@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta59",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta59/Prompet-win-0.5.0-beta59.zip",
-                    "sha256":  "27c46a28aa9cb15ea97ef3af499b3dbe2b3e0a815c4f5240e7ffcd0c8a2afdb0",
-                    "size":  126910608,
-                    "date":  "2026-12-13",
+                    "version":  "0.5.0-beta60",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta60/Prompet-win-0.5.0-beta60.zip",
+                    "sha256":  "ee901ced244829df72d8c7f4bb5fd99663b67d84455edb5c27659954d339e3aa",
+                    "size":  126910653,
+                    "date":  "2026-12-14",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에 이야기가 생겼어요. 원고 한 화(12쪽)를 채우면 레이 머리 옆에 말 칸(…)이 뜨고, 레이를 누르면 이야기를 들려줘요. 지금은 임시 글이에요.",
-                                  "ja":  "「一緒に集中する部屋」にストーリーが加わりました。原稿を一話分(12ページ)ためるとレイの頭の横に吹き出し(…)が出て、レイを押すと話を聞かせてくれます。いまは仮の文章です。",
-                                  "en":  "Focus room now has stories. Fill one episode (12 pages) and a speech bubble appears by Rei; click her to hear it. Placeholder text for now."
+                                  "ko":  "함께 집중하는 방 이야기 1화가 첫 집중을 끝내면 바로 열려요. 다음 이야기는 원고 한 화(12쪽)마다 하나씩 열려요.",
+                                  "ja":  "「一緒に集中する部屋」のストーリー第1話が、最初の集中を終えるとすぐ開くようになりました。次の話は原稿一話分(12ページ)ごとに開きます。",
+                                  "en":  "Focus room story episode 1 now opens after your first focus session. Later episodes open every 12 pages."
                               }
                 },
     "feedback":  {
