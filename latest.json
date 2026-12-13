@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta33",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta33/Prompet-win-0.5.0-beta33.zip",
-                    "sha256":  "d7b19e1e2da9d3cf5dc399c645f0d68e72a696964fff04c61f2dbb02a7836e10",
-                    "size":  117128304,
+                    "version":  "0.5.0-beta34",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta34/Prompet-win-0.5.0-beta34.zip",
+                    "sha256":  "2bede76d31fcbe394e020ec7502561684860679966ec90bb10fadea4b176bbd2",
+                    "size":  116955969,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방의 배경을 새 그림으로 바꿨어요. 더 어둡고 아늑한 방에 스탠드 빛이 책상 위로 퍼져요. 레이 자리와 창밖은 그대로예요.",
-                                  "ja":  "「一緒に集中する部屋」の背景が新しくなりました。少し暗く落ち着いた部屋に、デスクライトの光が机に広がります。レイの席と窓の外はそのままです。",
-                                  "en":  "The Focus room has a new background: a darker, cozier room with warm desk-lamp light. Rei\u0027s seat and the window view are unchanged."
+                                  "ko":  "함께 집중하는 방에서 창밖을 새벽·낮·노을로 바꾸면 화면이 뿌옇던 문제를 고쳤어요. 레이도 어두운 방에 어울리게 색을 맞췄어요.",
+                                  "ja":  "「一緒に集中する部屋」で窓の外を夜明け・昼・夕焼けにすると画面がかすんでいた問題を直しました。レイの色も暗い部屋になじむように合わせました。",
+                                  "en":  "Fixed the Focus room looking washed out at dawn, day and sunset. Rei is now color-matched to the darker room."
                               }
                 },
     "feedback":  {
