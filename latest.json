@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta57",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta57/Prompet-win-0.5.0-beta57.zip",
-                    "sha256":  "bf0e1dc8a1b1f97961d33da626d3146fa18d6b0144e4d6ef63540618069c76a8",
-                    "size":  126904433,
+                    "version":  "0.5.0-beta58",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta58/Prompet-win-0.5.0-beta58.zip",
+                    "sha256":  "408fff6f80875395de9ed642f11ae335abb57db5acbd1354aac13a601af63d85",
+                    "size":  126907376,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에 음악이 생겼어요. 첫 곡 \"Night Shift Notes\" — 방 설정(⚙)의 \"음악\"에서 크기를 맞추거나 끌 수 있어요.",
-                                  "ja":  "「一緒に集中する部屋」に音楽が流れるようになりました。最初の曲は「Night Shift Notes」— 部屋の設定(⚙)の「音楽」で音量を変えたり止めたりできます。",
-                                  "en":  "Focus room now has music. First track: \"Night Shift Notes\" — adjust or mute it under Music in the room settings (⚙)."
+                                  "ko":  "함께 집중하는 방에서 집중·휴식 시간을 직접 정할 수 있어요. 방 설정(⚙)의 \"뽀모도로\"에서 \"직접\"을 고르고 − / + 로 맞추세요.",
+                                  "ja":  "「一緒に集中する部屋」で集中と休憩の時間を自分で決められるようになりました。部屋の設定(⚙)の「ポモドーロ」で「カスタム」を選び、− / + で調整します。",
+                                  "en":  "Focus room: set your own focus and break lengths. Pick Custom under Pomodoro in the room settings (⚙) and adjust with − / +."
                               }
                 },
     "feedback":  {
