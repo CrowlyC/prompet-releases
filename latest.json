@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta47",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta47/Prompet-win-0.5.0-beta47.zip",
-                    "sha256":  "1cd9f6c3417b7c0f09ec508922946f8fc121aa35cfbff024aa3190eaf29aadd0",
-                    "size":  120078373,
+                    "version":  "0.5.0-beta48",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta48/Prompet-win-0.5.0-beta48.zip",
+                    "sha256":  "13c78e8722785b7cdf3fc71dea6a92009e72c69bd4333b410c09e90d1a9d9a1b",
+                    "size":  121907019,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방 화면이 레이 재킷처럼 바뀌었어요.",
-                                  "ja":  "「一緒に集中する部屋」の画面が、レイのジャケット風になりました。",
-                                  "en":  "Focus room: new jacket-patch look (pixel clock, cat patch, gold zipper bar)."
+                                  "ko":  "쉬는 시간엔 레이가 헤드폰을 목에 걸고 머그를 들고 쉬어요.",
+                                  "ja":  "休憩中は、レイがヘッドホンを首にかけてマグを持ってくつろぎます。",
+                                  "en":  "Focus room: Rei now takes breaks with headphones around her neck and a mug."
                               }
                 },
     "feedback":  {
