@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta52",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta52/Prompet-win-0.5.0-beta52.zip",
-                    "sha256":  "9a9093e2bcc9b377b3fd821da982768f8b101de44575ce78415dcbee48d62dc4",
-                    "size":  121979763,
+                    "version":  "0.5.0-beta53",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta53/Prompet-win-0.5.0-beta53.zip",
+                    "sha256":  "307342a329717d79f851981de0ea55a71cf374a38017f13271d23f65f4bae3a2",
+                    "size":  121979724,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방의 레이 대사를 다듬었어요.",
-                                  "ja":  "「一緒に集中する部屋」のレイのセリフを整えました。",
-                                  "en":  "Focus room: polished Rei\u0027s lines."
+                                  "ko":  "일본어로 쓸 때 레이가 사용자를 늘 「人類」라고 불러요.",
+                                  "ja":  "レイはユーザーをいつも「人類」と呼ぶようになりました。",
+                                  "en":  "Japanese: Rei now always calls you 人類 (humankind)."
                               }
                 },
     "feedback":  {
