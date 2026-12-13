@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta51",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta51/Prompet-win-0.5.0-beta51.zip",
-                    "sha256":  "d543cd7c73ef409f25dd4e2582cdd8e92ddda10a1c5dd2c4162d7ae7d3aabe6c",
-                    "size":  121979838,
+                    "version":  "0.5.0-beta52",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta52/Prompet-win-0.5.0-beta52.zip",
+                    "sha256":  "9a9093e2bcc9b377b3fd821da982768f8b101de44575ce78415dcbee48d62dc4",
+                    "size":  121979763,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방의 레이가 새 대사 115가지로 말해요.",
-                                  "ja":  "「一緒に集中する部屋」のレイが、新しいセリフ115種類で話します。",
-                                  "en":  "Focus room: Rei now has 115 new lines."
+                                  "ko":  "함께 집중하는 방의 레이 대사를 다듬었어요.",
+                                  "ja":  "「一緒に集中する部屋」のレイのセリフを整えました。",
+                                  "en":  "Focus room: polished Rei\u0027s lines."
                               }
                 },
     "feedback":  {
