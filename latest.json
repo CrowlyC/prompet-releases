@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta34",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta34/Prompet-win-0.5.0-beta34.zip",
-                    "sha256":  "2bede76d31fcbe394e020ec7502561684860679966ec90bb10fadea4b176bbd2",
-                    "size":  116955969,
+                    "version":  "0.5.0-beta35",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta35/Prompet-win-0.5.0-beta35.zip",
+                    "sha256":  "debe8fb56e2e9bb0f53e710625aa3de104125f142aa6217ac2c8f40de7fc0c31",
+                    "size":  116956993,
                     "date":  "2026-12-13",
                     "notes":  {
-                                  "ko":  "함께 집중하는 방에서 창밖을 새벽·낮·노을로 바꾸면 화면이 뿌옇던 문제를 고쳤어요. 레이도 어두운 방에 어울리게 색을 맞췄어요.",
-                                  "ja":  "「一緒に集中する部屋」で窓の外を夜明け・昼・夕焼けにすると画面がかすんでいた問題を直しました。レイの色も暗い部屋になじむように合わせました。",
-                                  "en":  "Fixed the Focus room looking washed out at dawn, day and sunset. Rei is now color-matched to the darker room."
+                                  "ko":  "함께 집중하는 방에서 레이의 말이 말풍선 대신 책상 아래 자막으로 나와요. 한 글자씩 나타나요.",
+                                  "ja":  "「一緒に集中する部屋」で、レイのセリフが吹き出しではなく机の下に字幕で表示されます。一文字ずつ現れます。",
+                                  "en":  "In the Focus room, Rei now speaks in subtitles under the desk instead of speech bubbles."
                               }
                 },
     "feedback":  {
