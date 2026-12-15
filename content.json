@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "channel": "release",
+  "items": [
+    {
+      "id": "focus",
+      "version": "0.4.3",
+      "size": 101295388,
+      "sha256": "6d6b55ba61bfed8b5bf278992f5c6b284bbad8765b1b6954df77f7ebada07ade",
+      "signature": "Mi1ZhZEd9wsrMHdbE/l\u002BP76rXRKAUp80k8O5lI1A6XdWCye8WOi9H90q1Ieqdll7Ip0EyP9XwC6BeyiKQciSZw==",
+      "fileName": "focus-0.4.3.html",
+      "download": "https://github.com/CrowlyC/prompet-releases/releases/download/room-focus-v0.4.3/focus-0.4.3.html",
+      "signingBytes": "UFJPTVBFVC1ST09NLTF8Zm9jdXN8MC40LjN8MTAxMjk1Mzg4fDZkNmI1NWJhNjFiZmVkOGI1YmYyNzg5OTJmNWM2YjI4NGJiYWQ4NzY1YjFiNjk1NGRmNzdmN2ViYWRhMDdhZGU="
+    }
+  ]
+}
