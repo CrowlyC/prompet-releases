@@ -1,14 +1,14 @@
 {
     "windows":  {
-                    "version":  "0.5.0-beta66",
-                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta66/Prompet-win-0.5.0-beta66.zip",
-                    "sha256":  "66315c58414a15755235baab88d7ab6119e06b417de29088542d3ff2122df954",
-                    "size":  135995678,
+                    "version":  "0.5.0-beta67",
+                    "url":  "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta67/Prompet-win-0.5.0-beta67.zip",
+                    "sha256":  "8a4bba95e62d707f53f8d1a60996f6ba758d95ea150531f7884a14c6105f98d1",
+                    "size":  136016899,
                     "date":  "2026-12-15",
                     "notes":  {
-                                  "ko":  "펫을 오른쪽 클릭해 「내 PC 관리」를 열어 보세요. CPU·메모리 사용량, 남은 공간, 디스크 상태와 지원되는 온도·팬을 확인할 수 있어요. 펫 알림은 선택 사항입니다. 센서가 제공되지 않으면 확인 불가로 표시되며 별도 드라이버를 설치하지 않아요.",
-                                  "ja":  "ペットを右クリックして「マイPC管理」を開いてください。CPU・メモリの使用率、空き容量、ディスクの状態、対応する温度とファンを確認できます。ペットの通知は任意です。取得できない値は「取得不可」と表示し、追加ドライバーはインストールしません。",
-                                  "en":  "Right-click your pet and open My PC to see CPU and memory use, free space, disk health and supported temperature and fan readings. Pet alerts are optional. Unsupported sensors show Unavailable. No additional drivers are installed."
+                                  "ko":  "내 PC 관리의 추천 앱에서 이 PC에 맞는 도구, 공식 다운로드와 프롬펫 연동 여부를 확인할 수 있어요. 지원되는 NVMe SSD는 별도 설치 없이 온도와 추정 잔여 수명을 직접 읽어요. CrystalDiskInfo의 저장 기록은 따로 표시해요. 기기와 연결 방식에 따라 측정 항목이 달라요.",
+                                  "ja":  "「マイPC管理」の「おすすめ」で、機種に合ったツール、公式ダウンロード先、Prompetとの連携状況を確認できます。対応するNVMe SSDの温度と推定残存寿命は追加アプリなしで取得します。CrystalDiskInfoの保存記録は別に表示します。取得できる項目は機種や接続方法により異なります。",
+                                  "en":  "Open My PC → App guide for device-specific tools, official downloads and Prompet integration status. Prompet reads temperatures and estimated life directly from supported NVMe SSDs without extra software. Saved CrystalDiskInfo records appear separately. Readings vary by device and connection."
                               }
                 },
     "feedback":  {
