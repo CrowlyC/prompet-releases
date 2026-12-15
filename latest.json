@@ -1,14 +1,14 @@
 {
   "windows": {
-    "version": "0.5.0-beta72",
-    "url": "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta72/Prompet-win-0.5.0-beta72.zip",
-    "sha256": "69626bbb785e44f6b1cae5c386a16581d16560f215d235b09c11f98d0eab383e",
-    "size": 112838741,
+    "version": "0.6.0",
+    "url": "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.6.0/Prompet-win-0.6.0.zip",
+    "sha256": "b0ec0578e88e93149a4c9155e41e00cac52fc67258dc2d038dcfc3e631163b3b",
+    "size": 112853073,
     "date": "2026-12-15",
     "notes": {
-      "ko": "이번 버전부터 실행 중 10분마다 새 버전을 확인해요. 집중 중이면 휴식이나 종료 후에 알려 드려요. 펫 알림 카드나 업데이트 NEW를 눌러 변경 사항을 확인하세요. 설정 → 윈도우 알림을 켜면 Windows 알림도 받을 수 있어요.",
-      "ja": "このバージョンから、起動中は10分ごとに更新を確認します。集中中は休憩か終了の後にお知らせします。ペットの通知カードか「アップデート NEW」で変更点を確認できます。設定 → Windowsの通知 をオンにすると、Windowsでも通知を受け取れます。",
-      "en": "From this version on, Prompet checks for updates every 10 minutes while running. During focus, alerts wait until your break or the end of the session. Open the pet’s notification card or Update NEW to review changes. For Windows alerts, enable Settings → Windows notifications."
+      "ko": "펫 메뉴를 정리했어요. 위쪽 이름으로 캐릭터를 바꾸고 AI 전송·대화·PC 작업을 따로 선택해요. 여러 곳에 보낼 때 받는 곳과 첨부 수를 확인하세요. 집중 타이머와 기록, 콘텐츠 보관함, 정밀 센서 화면도 다듬었어요.",
+      "ja": "上部の名前でキャラを変更できます。AIへの送信・キャラとの会話・PC操作を分けました。複数の宛先と添付数を送信前に確認できます。集中タイマー、記録、ライブラリ、センサー画面も改善しました。",
+      "en": "Select the pet’s name to change characters. AI messages, character chat and PC tasks now have separate controls. Review recipients and files before sending to multiple apps. The timer, focus history, library and sensors have clearer controls."
     }
   },
   "feedback": {

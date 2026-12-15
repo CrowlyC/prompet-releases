@@ -19,5 +19,6 @@ Release downloads for **Prompet**, an AI desktop buddy. (No source code here.)
 펫이 새 판을 확인할 때 읽는 파일이에요 (판 번호, 받을 주소, sha256 지문, 크기, 설명, 의견 설문지 주소).
 ペットがアップデートを確認するときに読むファイルです。 / The file the pet reads to check for updates.
 
-확인할 때 GitHub에 PC의 인터넷 주소(IP)만 남고, 다른 정보는 보내지 않아요.
-確認時に GitHub に残るのは IP アドレスだけで、ほかの情報は送りません。 / Only your IP address reaches GitHub; nothing else is sent.
+업데이트를 확인하면 GitHub에 IP 주소와 앱 버전이 전달돼요.
+更新確認時にGitHubにIPアドレスとアプリのバージョンが送られます。
+Update checks send your IP address and app version to GitHub.

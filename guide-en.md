@@ -9,17 +9,10 @@ Prompet is an **AI desktop buddy** that lives in the corner of your screen. It w
 ## 2. Download
 On the [Releases page](https://github.com/CrowlyC/prompet-releases/releases), find the **Prompet Windows …** with the highest number and click `Prompet-win-….zip` under **Assets**.
 
-## 3. Install (2 minutes)
-1. Right-click the zip → **Properties** → tick **"Unblock"** at the bottom → OK (fewer warnings)
-2. Extract it and double-click **`Install.cmd`**
-3. If a blue **"Windows protected your PC"** screen appears → **"More info"** → **"Run anyway"**
-   > This beta isn't code-signed yet, so Windows warns about it.
-4. Pick your options and press **[Install]** (desktop icon · Start menu · start at sign-in · launch now)
-5. When the character appears at the bottom right, you're done!
+## 3. Install
+Check the download source, extract the ZIP and open **Install.cmd**. Choose the shortcut and startup options, then install.
 
-> ⚠ **PCs with "Smart App Control" turned on will block it.** (Settings › Privacy & security › Windows Security › App & browser control)
-> Turning it off lets you run it. Recent Windows builds let you turn it back on in the same place, but **on some versions, turning it back on requires reinstalling Windows** — check before you turn it off.
-> Turning it back on blocks this unsigned beta again; the signed release will work with it on.
+> If Windows blocks the app, stop and leave the security settings in place. Check the download source and version. Contact your beta organizer or use **More → Send feedback** in your existing app.
 
 ## 4. Try it
 | To… | Do this |
@@ -27,22 +20,26 @@ On the [Releases page](https://github.com/CrowlyC/prompet-releases/releases), fi
 | See which AI chats are working | Hover over the character |
 | Send a question (to Claude, ChatGPT, Gemini at once) | **Double-click** the character or `Ctrl+Alt+C` |
 | Chat with the character | Click the speech bubble or `Ctrl+Alt+T` |
-| Menu (character, Pomodoro, settings…) | **Right-click** the character |
+| Menu (character, Focus timer, settings…) | **Right-click** the character |
 | Move it | Drag it |
 
 For English: right-click → ⚙ Settings → 🌐 "언어 · 言語 · Language" → "English".
 
+Select the name at the top to change characters. **Send to AI** lets you check recipients and attachment counts before sending to multiple apps. Reopen the latest failed draft to retry just the failed destinations. Choose **Request task** for PC tasks. Voice input is under **More** or Ctrl+Alt+V.
+
+The **Focus timer** and **My PC** work without AI apps. Install and open Rei’s room from **Content library → Focus with Rei**.
+
 ## 5. Send feedback 💌
-Right-click the character → **💌 Send feedback**. Anything helps — bugs, likes, wishes.
+Right-click the character → More → **💌 Send feedback**. Anything helps — bugs, likes, wishes.
 If something broke: **⚙ Settings › 🛠 Advanced › 📋 Copy diagnostic info**, then paste it into the form.
 
 ## 6. Updates ⬆
-It checks for a new version once a day. When one is out, the character tells you — just press **⬆ Update** in the menu.
+From beta72, Prompet checks for updates one minute after launch and every ten minutes after that. Focus sessions defer alerts until a break or the end. Select **Update** to review changes and choose when to install. In 0.6.0, **Settings → Update** has separate switches for version checks and character downloads. Windows notifications are under **Settings → Notifications**.
 
 ## 7. Uninstall
 Double-click **`Uninstall.cmd`** in the zip folder.
 
 ## Privacy
 - AI app screens are read **only on this PC**.
-- Only when you chat with the character or let it use the computer is content sent to the AI company you chose (you're asked first).
-- When checking for updates, only your IP address reaches GitHub.
+- Messages and files go to the selected apps. Your chosen AI service processes character chat and PC tasks.
+- Update checks send your IP address and app version to GitHub.
