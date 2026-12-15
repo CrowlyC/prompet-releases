@@ -1,14 +1,14 @@
 {
   "windows": {
-    "version": "0.5.0-beta70",
-    "url": "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta70/Prompet-win-0.5.0-beta70.zip",
-    "sha256": "c7c51893610f0c62d00894d5e71d0617f4b68be2e5b6fc742474191679e7c454",
-    "size": 112837617,
+    "version": "0.5.0-beta71",
+    "url": "https://github.com/CrowlyC/prompet-releases/releases/download/win-v0.5.0-beta71/Prompet-win-0.5.0-beta71.zip",
+    "sha256": "f69f77a14b3a0d92abbc821a2a3bf0ff4babe3e94e6cb29c59d8013c2caee8bc",
+    "size": 112837681,
     "date": "2026-12-15",
     "notes": {
-      "ko": "집중 중이라면 먼저 마친 뒤 업데이트해 주세요. 새 메뉴에서 Focus with Rei를 한 번 설치하면 기존 원고와 이야기 진도가 이어져요. 뽀모도로 위젯과 할 일, 통합 집중 기록도 확인해 보세요.",
-      "ja": "集中を終えてから更新してください。新メニューから Focus with Rei を一度インストールすると、以前の原稿と物語の進行が引き継がれます。ポモドーロのタイマー、タスクと集中記録もお試しください。",
-      "en": "Finish your session before updating. Install Focus with Rei once from the new menu to keep story progress. Try the Pomodoro widget, tasks and combined focus history. The room supports Korean and Japanese."
+      "ko": "Focus with Rei는 콘텐츠 보관함에서 열어 주세요. 펫 메뉴의 바로가기를 뺐어요. 이미 설치한 작품과 집중 기록은 그대로예요. 처음이라면 보관함에서 목록 확인을 눌러 설치해 주세요.",
+      "ja": "Focus with Rei はコンテンツライブラリから開いてください。ペットのメニューからショートカットを外しました。インストール済みの作品と記録はそのままです。初めての場合は「一覧を更新」からインストールしてください。",
+      "en": "Open Focus with Rei from the Content library. We removed the top-level shortcut. Your installation and progress are preserved. On first use, select Check for updates in the library to install the room."
     }
   },
   "feedback": {
